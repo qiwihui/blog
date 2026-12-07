@@ -1,6 +1,15 @@
-# CPython Internals 笔记 ── 编译 Python
-
-
+---
+title: "CPython Internals 笔记 ── 编译 Python"
+date: 2021-08-24
+updated: 2021-08-24
+category: "技术"
+tags:
+  - "Python"
+  - "读书笔记"
+  - "CPython"
+issue: 149
+description: "现在你已经下载了 CPython 开发环境并对其进行了配置，你可以将 CPython 源代码编译成一个可执行的解释器。 与 Python 文件不同，C 源代码每次更改时都必须重新编译。 在前一章中，我们已经设置开发环境，并设置了运行“Build”阶段的选项，该选项将重新编译 CPython。 在构建步骤..."
+---
 现在你已经下载了 CPython 开发环境并对其进行了配置，你可以将 CPython 源代码编译成一个可执行的解释器。
 
 与 Python 文件不同，C 源代码每次更改时都必须重新编译。
@@ -145,5 +154,3 @@ PGO 可以插入一个有条件执行的对该函数的直接调用。然后可�
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/149)
-
-

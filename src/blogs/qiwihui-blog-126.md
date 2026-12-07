@@ -1,6 +1,13 @@
-# 09. 异常和错误 — Python 进阶
-
-
+---
+title: "09. 异常和错误 — Python 进阶"
+date: 2021-03-25
+updated: 2021-03-29
+category: "技术"
+tags:
+  - "Python"
+issue: 126
+description: "Python程序在遇到错误后立即终止。在Python中，错误可以是语法错误或异常。 在本文中，我们将关注以下内容： - 语法错误与异常 - 如何抛出异常 - 如何处理异常 - 常见的内置异常 - 如何定义自己的异常 当解析器检测到语法不正确的语句时发生语法错误。 语法错误可以是例如拼写错误，缺少括号，没..."
+---
 Python程序在遇到错误后立即终止。在Python中，错误可以是语法错误或异常。 在本文中，我们将关注以下内容：
 
 - 语法错误与异常
@@ -244,5 +251,3 @@ except ValueTooLowError as e:
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/126)
-
-

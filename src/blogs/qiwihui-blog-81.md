@@ -1,6 +1,14 @@
-# 学习Django──我犯的初学者错误以及如何避免
-
-
+---
+title: "学习Django──我犯的初学者错误以及如何避免"
+date: 2020-01-20
+updated: 2020-01-20
+category: "技术"
+tags:
+  - "翻译"
+  - "Python"
+issue: 81
+description: "这篇文章是 reddit 上用户 unknownguy0518 发表的他在学习Django是所犯的初学者错误，以及他的一些建议。更多具体的内容可以前往对应的 话题 查看。 我是 Django Web 框架的新手。我也不是专业的程序员。我没有任何人的帮助，我学到的一切都是通过反复试验而得出的。我犯了无数的..."
+---
 > 这篇文章是 reddit 上用户 [unknownguy0518](https://www.reddit.com/user/unknownguy0518/) 发表的他在学习Django是所犯的初学者错误，以及他的一些建议。更多具体的内容可以前往对应的 [话题](https://www.reddit.com/r/django/comments/eld87j/learning_django_beginner_mistakes_i_made_that_you/) 查看。
 
 我是 Django Web 框架的新手。我也不是专业的程序员。我没有任何人的帮助，我学到的一切都是通过反复试验而得出的。我犯了无数的错误，当我回首时，我现在笑了。在艰难学习了很多基础知识之后，我成功地创建了一个简单的网站来添加/更新/删除联系人。它已部署在 Heroku（免费服务器）中。我在这里写的内容纯属我个人观点。如果你是初学者，并且热衷于探索 Django 的世界，则应该阅读这篇文章。它可能会帮助你解决问题。
@@ -112,5 +120,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/81)
-
-

@@ -1,6 +1,15 @@
-# GitHub Actions 第1天：CI/CD 触发器
-
-
+---
+title: "GitHub Actions 第1天：CI/CD 触发器"
+date: 2020-03-20
+updated: 2020-03-20
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 84
+description: "GitHub Actions是一个独立的系统：它提供了 CI/CD 构建功能──能够构建和测试 Pull Request 并合并到你的master分支中──但它不只限于构建系统。 它已经集成到GitHub中，并且 只要你的项目库中发生任何事件（例如正在创建发行版或正在评论问题），都可以触发并运行工作流。"
+---
 GitHub Actions是一个独立的系统：它提供了 CI/CD 构建功能──能够构建和测试 Pull Request 并合并到你的master分支中──但它不只限于构建系统。 它已经集成到GitHub中，并且 [只要你的项目库中发生任何事件](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/events-that-trigger-workflows)（例如正在创建发行版或正在评论问题），都可以触发并运行工作流。
 
 我将在这个月更多地讨论那些项目库自动化方案，但是你要知道，这种灵活性将有助于理解如何进行 CI/CD 构建设置。 GitHub Actions 允许你定义一个 *触发器* 来控制工作流程的运行时间。每当你的项目库中发生与该触发器匹配的操作时，工作流运行都会进入排队队列中准备。
@@ -52,5 +61,3 @@ on:
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/84)
-
-

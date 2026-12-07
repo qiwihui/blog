@@ -1,6 +1,13 @@
-# 使用 Sphinx 撰写技术文档并生成 PDF 总结
-
-
+---
+title: "使用 Sphinx 撰写技术文档并生成 PDF 总结"
+date: 2019-02-24
+updated: 2019-03-01
+category: "技术"
+tags:
+  - "技术"
+issue: 57
+description: "这几天准备编排部分翻译的书籍和文档，找了好些工具，最终定格在 Sphinx 上，并基于 ReadTheDocs 提供的 SaaS 服务进行分发和分享。本篇博客是对整个过程的一次记录和总结。 项目代码：qiwihui/sphinx-doc-starter"
+---
 这几天准备编排部分翻译的书籍和文档，找了好些工具，最终定格在 Sphinx 上，并基于 [ReadTheDocs](https://readthedocs.org) 提供的 SaaS 服务进行分发和分享。本篇博客是对整个过程的一次记录和总结。
 
 项目代码：[qiwihui/sphinx-doc-starter](https://github.com/qiwihui/sphinx-doc-starter)
@@ -388,5 +395,3 @@ $ fc-list :lang=zh
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/57)
-
-

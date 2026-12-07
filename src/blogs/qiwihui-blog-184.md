@@ -1,5 +1,14 @@
-# 从 0 搭建 OpenClaw Agent（Node 安装 + ChatGPT 配置 + 实战）
-
+---
+title: "从 0 搭建 OpenClaw Agent（Node 安装 + ChatGPT 配置 + 实战）"
+date: 2026-03-17
+updated: 2026-03-17
+category: "技术"
+tags:
+  - "AI Agent"
+  - "OpenClaw"
+issue: 184
+description: "目标：30 分钟内搭出一个可用的 OpenClaw agent，能接消息、能调用工具、能持续工作。 OpenClaw 是一个多通道、多代理、可工具调用的 Agent 运行框架。 你可以把它当成： 消息入口 + Agent 路由 + 工具执行 + 持续会话 的一体化系统。"
+---
 > 目标：30 分钟内搭出一个可用的 OpenClaw agent，能接消息、能调用工具、能持续工作。
 
 ## 1. OpenClaw 是什么？

@@ -1,6 +1,15 @@
-# GitHub Actions 第7天：入门工作流程
-
-
+---
+title: "GitHub Actions 第7天：入门工作流程"
+date: 2020-03-22
+updated: 2020-03-26
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 90
+description: "如果你仅创建了一个或两个GitHub Actions工作流，则可能对如何起步不太关注，但是GitHub Actions团队关注如何起步，他们努力工作，以使你能尽可能轻松地开始使用Actions。 在创建新工作流程时，GitHub首先要考虑的是存储库中的代码类型。GitHub Actions使用成熟的语言..."
+---
 如果你仅创建了一个或两个GitHub Actions工作流，则可能对如何起步不太关注，但是GitHub Actions团队关注如何起步，他们努力工作，以使你能尽可能轻松地开始使用Actions。
 
 在创建新工作流程时，GitHub首先要考虑的是存储库中的代码类型。GitHub Actions使用成熟的[语言工具](https://github.com/github/linguist)来了解你的存储库包含哪种代码。这是为GitHub许多其他部分提供支持的工具，其中包括存储库主页上的语言统计栏。
@@ -32,5 +41,3 @@ GitHub Actions不仅具有构建和测试项目的能力，还有工作流可以
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/90)
-
-

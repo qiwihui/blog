@@ -1,6 +1,15 @@
-# CPython Internals 笔记 ── Python 语言和语法
-
-
+---
+title: "CPython Internals 笔记 ── Python 语言和语法"
+date: 2021-08-25
+updated: 2021-08-25
+category: "技术"
+tags:
+  - "Python"
+  - "读书笔记"
+  - "CPython"
+issue: 150
+description: "编译器的目的是将一种语言转换成另一种语言。把编译器想象成一个翻译器。 比如你会雇一个翻译来听你说英语，然后翻译成日语。 为此，翻译人员必须了解源语言和目标语言的语法结构。 有些编译器会编译成低级机器码，可以直接在系统上执行。其他编译器会编译成一种中间语言，由虚拟机执行。"
+---
 编译器的目的是将一种语言转换成另一种语言。把编译器想象成一个翻译器。
 比如你会雇一个翻译来听你说英语，然后翻译成日语。
 
@@ -550,5 +559,3 @@ COLONEQUAL              ':='
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/150)
-
-

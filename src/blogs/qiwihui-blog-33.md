@@ -1,6 +1,14 @@
-# 使用Github提供的功能做一些有趣的事情
-
-
+---
+title: "使用Github提供的功能做一些有趣的事情"
+date: 2018-09-10
+updated: 2018-09-10
+category: "技术"
+tags:
+  - "GitHub"
+  - "Tips"
+issue: 33
+description: "Github 除了作为代码仓库并与全世界的开发者共同协作外，利用 Github 还能做一些其他有趣的事情，这篇文章将简要介绍这些功能。 Github 并非博客托管站点，但确实很多程序员都喜欢用来写博客。使用 Github 写博客的方法有以下几种。"
+---
 Github 除了作为代码仓库并与全世界的开发者共同协作外，利用 Github 还能做一些其他有趣的事情，这篇文章将简要介绍这些功能。
 
 <!--more-->
@@ -44,5 +52,3 @@ Github Zenhub
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/33)
-
-

@@ -1,6 +1,14 @@
-# 如何阅读苹果开发文档
-
-
+---
+title: "如何阅读苹果开发文档"
+date: 2019-01-15
+updated: 2019-04-10
+category: "技术"
+tags:
+  - "翻译"
+  - "iOS"
+issue: 46
+description: "原文：How to read Apple’s developer documentation 对于很多人来说，这篇文章听起来很奇怪，因为我们已经习惯了 Apple 的 API 文档的工作方式，因此我们精神上已经经过调整以快速找到我们想要的东西。"
+---
 ![coding-woman-5](https://user-images.githubusercontent.com/3297411/51306754-16f48780-1a79-11e9-9959-b6f94a4cae45.jpg)
 
 原文：[How to read Apple’s developer documentation](https://www.hackingwithswift.com/articles/167/how-to-read-apples-developer-documentation)
@@ -196,5 +204,3 @@ open class SCNAnimation : NSObject, SCNAnimationProtocol, NSCopying, NSSecureCod
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/46)
-
-

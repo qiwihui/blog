@@ -1,6 +1,13 @@
-# 《数据密集型应用的设计》读书笔记──第一章：可靠性，可扩展性，可维护性
-
-
+---
+title: "《数据密集型应用的设计》读书笔记──第一章：可靠性，可扩展性，可维护性"
+date: 2021-07-13
+updated: 2021-08-03
+category: "技术"
+tags:
+  - "读书笔记"
+issue: 143
+description: "数据密集型（data-intensive）而非计算密集型（compute-intensive）： - 数据量、数据复杂性、以及数据的变更速度 - 数据密集型应用基本组件 - 存储数据，以便自己或其他应用程序之后能再次找到 （ 数据库（database） ） - 记住开销昂贵操作的结果，加快读取速度（ 缓..."
+---
 # 第一章：可靠性，可扩展性，可维护性
 
 数据密集型（data-intensive）而非计算密集型（compute-intensive）：
@@ -173,5 +180,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/143)
-
-

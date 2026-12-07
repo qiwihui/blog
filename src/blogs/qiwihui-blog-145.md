@@ -1,6 +1,13 @@
-# 七月小结（2021.07）
-
-
+---
+title: "七月小结（2021.07）"
+date: 2021-08-02
+updated: 2021-08-02
+category: "生活"
+tags:
+  - "总结"
+issue: 145
+description: "1. 恢复断更一年的《Python 周报（Python weekly）》和对应的公众号； 2. 咨询猫行为专家，很大程度解决猫猫晚上闹人和喂食的问题； 3. 开始学习蛙泳； 4. 上线了一个 macOS APP：Egges，一个 macOS 平台上的 Elasticsearch 集群管理用具。"
+---
 ### 七月发生了什么事情
 
 1. 恢复断更一年的《[Python 周报（Python weekly）](https://pyweekly.qiwihui.com/)》和对应的公众号；
@@ -39,5 +46,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/145)
-
-

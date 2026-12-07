@@ -1,6 +1,13 @@
-# 21. 上下文管理器 — Python 进阶
-
-
+---
+title: "21. 上下文管理器 — Python 进阶"
+date: 2021-03-29
+updated: 2021-03-29
+category: "技术"
+tags:
+  - "Python"
+issue: 132
+description: "上下文管理器是资源管理的绝佳工具。 它们使你可以在需要时精确地分配和释放资源。 一个著名的例子是 with open() 语句： 这将打开一个文件，并确保在程序执行离开with语句的上下文之后自动将其关闭。 它还处理异常，并确保即使在发生异常的情况下也能正确关闭文件。 在内部，上面的代码翻译成这样的东西："
+---
 上下文管理器是资源管理的绝佳工具。 它们使你可以在需要时精确地分配和释放资源。 一个著名的例子是 `with open()` 语句：
 
 ```python
@@ -202,5 +209,3 @@ with open_managed_file('notes.txt') as f:
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/132)
-
-

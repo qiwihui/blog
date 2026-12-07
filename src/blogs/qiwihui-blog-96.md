@@ -1,6 +1,15 @@
-# GitHub Actions 第13天：条件
-
-
+---
+title: "GitHub Actions 第13天：条件"
+date: 2020-03-27
+updated: 2020-03-27
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 96
+description: "昨天我们看到，当你运行工作流程时，有许多可用数据。你可以在run步骤中使用这些数据，并将其与构建脚本，部署步骤或存储库自动化一起使用。但是你也可以在工作流本身中使用它。 利用这些数据的一种有用方法是有条件地使用它来运行工作流步骤。 例如，你可能想在执行步骤之前检查工作流在其中运行的存储库的名称。如果你正..."
+---
 昨天我们看到，当你运行工作流程时，有许多可用数据。你可以在run步骤中使用这些数据，并将其与构建脚本，部署步骤或存储库自动化一起使用。但是你也可以在工作流本身中使用它。
 
 利用这些数据的一种有用方法是[有条件地使用它来运行工作流步骤](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/workflow-syntax-for-github-actions#jobsjob_idif)。
@@ -31,5 +40,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/96)
-
-

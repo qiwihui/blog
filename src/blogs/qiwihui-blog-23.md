@@ -1,6 +1,13 @@
-# 使用免费的let’s encrypt证书为网站开启https（已过时）
-
-
+---
+title: "使用免费的let’s encrypt证书为网站开启https（已过时）"
+date: 2018-09-10
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 23
+description: "这篇博客将介绍使用免费的let's encrypt证书, 为网站开启https。 (https, http over ssl) (free, easy) (directory tree) 我使用的是Debian 7，其他系统类似。 1. 使用官方推荐的letsencrypt-auto安装："
+---
 这篇博客将介绍使用免费的let's encrypt证书, 为网站开启https。
 <!--more-->
 
@@ -138,5 +145,3 @@ Let's Encrypt TLS/SSL is free.
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/23)
-
-

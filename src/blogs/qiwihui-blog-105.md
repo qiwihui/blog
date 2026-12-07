@@ -1,6 +1,13 @@
-# 用 Rust Actix-web 写一个 Todo 应用（一）── Hello world 和 REST 接口
-
-
+---
+title: "用 Rust Actix-web 写一个 Todo 应用（一）── Hello world 和 REST 接口"
+date: 2020-10-20
+updated: 2020-10-26
+category: "技术"
+tags:
+  - "Rust"
+issue: 105
+description: "actix 是 Rust 生态中的 Actor 系统。actix-web 是在 actix actor 框架和 Tokio 异步 IO 系统之上构建的高级 Web 框架。 本篇博客实践使用 actix-web 实现一个简单的 todo 应用。基本要求：了解 rust 基本语法，了解一定的 sql 和 d..."
+---
 ## Actix
 
 actix 是 Rust 生态中的 Actor 系统。actix-web 是在 actix actor 框架和 Tokio 异步 IO 系统之上构建的高级 Web 框架。
@@ -493,5 +500,3 @@ pub async fn get_todos(client: &Client) -> Result<Vec<TodoList>, Error> {
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/105)
-
-

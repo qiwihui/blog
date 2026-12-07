@@ -1,6 +1,13 @@
-# Crypto Coven 加密女巫 NFT 合约解读
-
-
+---
+title: "Crypto Coven 加密女巫 NFT 合约解读"
+date: 2022-01-27
+updated: 2022-01-27
+category: "技术"
+tags:
+  - "区块链"
+issue: 152
+description: "本文主要是对 @mannynotfound 的推文 https://twitter.com/mannynotfound/status/1470535464922845187 的整理和补充。 加密女巫的合约代码堪称艺术品。代码出自工程师 Matthew Di Ferrante(@matthewdif)，涉..."
+---
 本文主要是对 [@mannynotfound](https://twitter.com/mannynotfound) 的推文 [https://twitter.com/mannynotfound/status/1470535464922845187](https://twitter.com/mannynotfound/status/1470535464922845187) 的整理和补充。
 
 加密女巫的合约代码堪称艺术品。代码出自工程师 Matthew Di Ferrante([@matthewdif](https://twitter.com/matthewdif))，涉及 gas 优化，修改器以及 Opensea 预授权等诸多优化措施，对于学习 NFT 合约是个很好的参考材料。
@@ -553,5 +560,3 @@ NFT 市场和个人可通过检索版税支付信息 `royaltyInfo()` 来实施�
 1. **[为什么说 EIP-2981 的生效对于 NFT 创作者来说至关重要？](https://mp.weixin.qq.com/s/DVUYmHLJE75GJ2ATdtYhEw)**
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/152)
-
-

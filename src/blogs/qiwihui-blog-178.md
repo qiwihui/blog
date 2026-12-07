@@ -1,6 +1,14 @@
-# Tornado Cash 代码实践系列 | Tornado Cash in practice
-
-
+---
+title: "Tornado Cash 代码实践系列 | Tornado Cash in practice"
+date: 2024-08-18
+updated: 2024-08-18
+category: "技术"
+tags:
+  - "区块链"
+  - "零知识证明"
+issue: 178
+description: "这个系列的视频将从零到一实现 Tornado Cash 的功能，包括零知识证明电路，智能合约以及证明验证。希望你能从中学习到 Tornado Cash 的所用到的技术，并知道如何构建一个零知识证明应用。 Tornado Cash 是一个以太坊上的混币器，通过使用零知识证明（Zero Knowledge..."
+---
 这个系列的视频将从零到一实现 Tornado Cash 的功能，包括零知识证明电路，智能合约以及证明验证。希望你能从中学习到 Tornado Cash 的所用到的技术，并知道如何构建一个零知识证明应用。
 
 [Tornado Cash](https://tornadoeth.cash/) 是一个以太坊上的混币器，通过使用零知识证明（Zero Knowledge Proof），Tornado Cash 可以打破区块链上源地址和目标地址之间的关联，解决隐私泄露的问题。Tornado Cash 使用了 Merkle 树和零知识证明电路，并在智能合约验证零知识证明。

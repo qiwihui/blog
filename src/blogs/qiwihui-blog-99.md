@@ -1,6 +1,15 @@
-# GitHub Actions 第16天：共享数据的条件
-
-
+---
+title: "GitHub Actions 第16天：共享数据的条件"
+date: 2020-03-29
+updated: 2020-03-29
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 99
+description: "昨天，我们研究了如何在工作流步骤之一中设置自定义数据，以便在后续步骤中使用。我们通过向env上下文添加数据来做到这一点，它是一个你可以读写的属性包。 但是你不必将自己局限于仅在你的步骤中使用 env 上下文。你还可以在工作流本身中使用 env 上下文，并根据在先前步骤中设置的数据来设置条件。"
+---
 昨天，我们研究了如何在工作流步骤之一中[设置自定义数据](https://qiwihui.com/qiwihui-blog-98/)，以便在后续步骤中使用。我们通过向[env上下文](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/contexts-and-expression-syntax-for-github-actions#contexts)添加数据来做到这一点，它是一个你可以读写的属性包。
 
 但是你不必将自己局限于仅在你的步骤中使用 `env` 上下文。你还可以在工作流本身中使用 `env` 上下文，并根据在先前步骤中设置的数据来[设置条件](https://qiwihui.com/qiwihui-blog-96/)。
@@ -33,5 +42,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/99)
-
-

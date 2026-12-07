@@ -1,6 +1,13 @@
-# word2vec理解思路
-
-
+---
+title: "word2vec理解思路"
+date: 2019-04-16
+updated: 2019-04-30
+category: "技术"
+tags:
+  - "深度学习"
+issue: 66
+description: "本文归纳整理了一些论文和博客对word2vec的理解，以期理解word2vec。 1. 词的独热表示（One-Hot Representation） - 容易受维数灾难的困扰； - 不能很好地刻画词与词之间的相似性，任意两个词之间都是孤立的；"
+---
 本文归纳整理了一些论文和博客对word2vec的理解，以期理解word2vec。
 
 ## 概述
@@ -105,5 +112,3 @@ CBOW和Skip-gram：
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/66)
-
-

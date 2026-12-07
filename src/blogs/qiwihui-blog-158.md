@@ -1,6 +1,13 @@
-# Across 跨链桥合约解析
-
-
+---
+title: "Across 跨链桥合约解析"
+date: 2022-03-18
+updated: 2022-09-17
+category: "技术"
+tags:
+  - "区块链"
+issue: 158
+description: "以太坊跨链协议 Across 是一种新颖的跨链方法，它结合了乐观预言机（Optimistic Oracle）、绑定中继者和单边流动性池，可以提供从 Rollup 链到以太坊主网的去中心化即时交易。目前，Across 协议通过集成以太坊二层扩容方案Optimism、Arbitrum和Boba Networ..."
+---
 ## 什么是 Across
 
 以太坊跨链协议 [Across](https://across.to/) 是一种新颖的跨链方法，它结合了乐观预言机（Optimistic Oracle）、绑定中继者和单边流动性池，可以提供从 Rollup 链到以太坊主网的去中心化即时交易。目前，Across 协议通过集成以太坊二层扩容方案Optimism、Arbitrum和Boba Network支持双向桥接，即可将资产从L1发送至L2，亦可从L2发送至L1。
@@ -881,5 +888,3 @@ Across 协议整体结构简单，流程清晰，支持了 Across 协议安全�
 代码中调用了 Optimistic Oracle 的接口来出和解决争议，对应的逻辑有空之后详说。
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/158)
-
-

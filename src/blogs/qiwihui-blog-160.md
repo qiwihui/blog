@@ -1,6 +1,13 @@
-# Across 代币发布提案 v2
-
-
+---
+title: "Across 代币发布提案 v2"
+date: 2022-04-30
+updated: 2022-04-30
+category: "技术"
+tags:
+  - "区块链"
+issue: 160
+description: "这是一个修订后的提案，它建立在最初的 Across 代币发布提案的基础上，增加了社区反馈和实施细节。 Across 代币的推出将发展和团结 Across 社区，激励流动性提供者，提高 Across 的知名度，并进一步实现成为最快和最便宜的 L2 桥的使命。 该提案概述了代币发布计划，大致可分为两部分："
+---
 # Across 代币发布提案 v2
 
 这是一个修订后的提案，它建立在[最初的 Across 代币发布提案](https://forum.across.to/t/across-token-launch-proposal/195)的基础上，增加了社区反馈和实施细节。
@@ -86,5 +93,3 @@ Across 代币的推出将发展和团结 Across 社区，激励流动性提供�
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/160)
-
-

@@ -1,6 +1,13 @@
-# SVG NFT 全面实践 ── scaffold-eth loogies-svg-nft 项目完整指南
-
-
+---
+title: "SVG NFT 全面实践 ── scaffold-eth loogies-svg-nft 项目完整指南"
+date: 2022-02-14
+updated: 2022-02-15
+category: "技术"
+tags:
+  - "区块链"
+issue: 153
+description: "注：这篇文章是我投稿于“李大狗Leeduckgo”公众号的文章，原文地址：SVG NFT 全面实践 | Web3.0 dApp 开发（六）。 loogies-svg-nft 是 scaffold-eth 提供的一个简单的 NFT 铸造和展示的项目，在本教程中，我们将带领大家一步步分析和实现这个项目。"
+---
 注：这篇文章是我投稿于“李大狗Leeduckgo”公众号的文章，原文地址：[SVG NFT 全面实践 | Web3.0 dApp 开发（六）](https://mp.weixin.qq.com/s/WvTFk3E6FjfHtXfp2uHkrw)。
 
 ---
@@ -882,5 +889,3 @@ export default Home;
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/153)
-
-

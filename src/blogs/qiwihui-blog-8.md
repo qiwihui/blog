@@ -1,6 +1,13 @@
-# One small story by Fan Zhang at GMIC 2014
-
-
+---
+title: "One small story by Fan Zhang at GMIC 2014"
+date: 2018-09-10
+updated: 2019-01-31
+category: "生活"
+tags:
+  - "生活"
+issue: 8
+description: "I attended GMIC 2014 in Beijing at May 5 th and May 6 th . GMIC is short for Global Mobile Internet Conference, and it is a really huge conference. I ju..."
+---
 I attended GMIC 2014 in Beijing at May 5<sup>th</sup> and May 6<sup>th</sup>.
 GMIC is short for Global Mobile Internet Conference, and it is a really huge conference.
 I just want to share a small story I heard in the conference.
@@ -31,5 +38,3 @@ I would like to go to Midi festival the next time in Beijing, and listen to this
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/8)
-
-

@@ -1,6 +1,13 @@
-# Seek, think then speak
-
-
+---
+title: "Seek, think then speak"
+date: 2018-09-10
+updated: 2019-01-31
+category: "生活"
+tags:
+  - "观点"
+issue: 11
+description: "“Seek, think then speak”，这是我在我的Twitter 上的签名，也是我在日常生活和工作中一个做事的基本准则。当自己得到一个消息，或者开始一个 新的任务的时候，不是下意识地就相信这个消息，开始这个任务，而是要经过这三步过程之后， 得出自己的结论，才开始行动。"
+---
 “Seek, think then speak”，这是我在我的[Twitter](https://twitter.com/Weihui_Q)
 上的签名，也是我在日常生活和工作中一个做事的基本准则。当自己得到一个消息，或者开始一个
 新的任务的时候，不是下意识地就相信这个消息，开始这个任务，而是要经过这三步过程之后，
@@ -36,5 +43,3 @@ speak才是真理。
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/11)
-
-

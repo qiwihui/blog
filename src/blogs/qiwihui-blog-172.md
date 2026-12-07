@@ -1,6 +1,13 @@
-# Sui 数据类型讲解
-
-
+---
+title: "Sui 数据类型讲解"
+date: 2023-02-14
+updated: 2023-02-14
+category: "技术"
+tags:
+  - "区块链"
+issue: 172
+description: "这篇文章中，我们将介绍 Sui 中常见的数据结构，这些结构包含 Sui Move 和 Sui Framework 中提供的基础类型和数据结构，理解和熟悉这些数据结构对于 Sui Move 的理解和应用大有裨益。 首先，我们先快速复习一下 Sui Move 中使用到的基础类型。"
+---
 这篇文章中，我们将介绍 Sui 中常见的数据结构，这些结构包含 Sui Move 和 Sui Framework 中提供的基础类型和数据结构，理解和熟悉这些数据结构对于 Sui Move 的理解和应用大有裨益。
 
 首先，我们先快速复习一下 Sui Move 中使用到的基础类型。
@@ -1038,5 +1045,3 @@ sui client call \
 至此，我们介绍完了 Sui Move 中主要的数据类型及其使用方法，希望大家学习和理解 Sui Move 有一定的帮助。
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/172)
-
-

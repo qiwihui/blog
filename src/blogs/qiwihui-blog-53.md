@@ -1,6 +1,13 @@
-# 在 Mac OS X 上使用 iodine 配置 DNS 隧道
-
-
+---
+title: "在 Mac OS X 上使用 iodine 配置 DNS 隧道"
+date: 2019-01-30
+updated: 2019-05-09
+category: "技术"
+tags:
+  - "技术"
+issue: 53
+description: "DNS 隧道，是隐蔽信道的一种，通过将其他协议封装在DNS协议中传输建立通信。 本文是在 Mac OS X 上实践的 DNS 隧道的一个记录，关于这个方法的原理，请具体参考 DNS Tunneling及相关实现。 准备一台 VPS 以及一个域名（比如 qiwihui.com），在域名的 DNS 配置中添..."
+---
 > DNS 隧道，是隐蔽信道的一种，通过将其他协议封装在DNS协议中传输建立通信。
 
 本文是在 Mac OS X 上实践的 DNS 隧道的一个记录，关于这个方法的原理，请具体参考 [DNS Tunneling及相关实现](https://cloud.tencent.com/developer/article/1040276)。
@@ -135,5 +142,3 @@ round-trip min/avg/max/stddev = 230.201/239.232/268.602/14.751 ms
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/53)
-
-

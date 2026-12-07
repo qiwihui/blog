@@ -1,6 +1,13 @@
-# Verkle Trie 从 0 到 1
-
-
+---
+title: "Verkle Trie 从 0 到 1"
+date: 2024-05-14
+updated: 2024-05-14
+category: "技术"
+tags:
+  - "区块链"
+issue: 175
+description: "1. How to store multiple files remotely and know that those files haven’t been changed? 2. Given a starting 𝑥, compute 𝑥↦𝑥^3+5, and repeat that 1 millio..."
+---
 video: <https://youtu.be/yfQ0CUU4zik>
 
 docs: <https://qiwihui.notion.site/Verkle-trie-8fa545dff5014191bfb6af2765b42e6e?pvs=4>
@@ -345,5 +352,3 @@ Summary:
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/175)
-
-

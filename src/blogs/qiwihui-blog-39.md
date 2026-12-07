@@ -1,6 +1,13 @@
-# Elasticsearch cheat sheet
-
-
+---
+title: "Elasticsearch cheat sheet"
+date: 2018-10-15
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 39
+description: "curl -X : / / / bool must: 所有的查询都必须为真 bool should: 只要有一个查询匹配 bool must not: 查询列表中的的所有查询都必须都不为真 score: 指定的搜索查询匹配程度的一个相对度量。得分越高，文档越相关，得分越低文档的相关度越低。 Elasti..."
+---
 ### 1
 
 `curl -X<REST Verb> <Node>:<Port>/<Index>/<Type>/<ID>`
@@ -63,5 +70,3 @@ doc['my_field'].value和_source.my_field之间的不同:
 - https://gist.github.com/stephen-puiszis/212b8a8b37f67c670422
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/39)
-
-

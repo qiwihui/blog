@@ -1,6 +1,13 @@
-# 02. Tuple — Python 进阶
-
-
+---
+title: "02. Tuple — Python 进阶"
+date: 2021-03-21
+updated: 2021-03-22
+category: "技术"
+tags:
+  - "Python"
+issue: 119
+description: "元组（Tuple）是对象的集合，它有序且不可变。 元组类似于列表，主要区别在于不可变性。 在Python中，元组用圆括号和逗号分隔的值书写。 - 通常用于属于同一目标的对象。 - 将元组用于异构（不同）数据类型，将列表用于同类（相似）数据类型。 - 由于元组是不可变的，因此通过元组进行迭代比使用列表进行..."
+---
 元组（Tuple）是对象的集合，它有序且不可变。 元组类似于列表，主要区别在于不可变性。 在Python中，元组用圆括号和逗号分隔的值书写。
 
 <!--more-->
@@ -256,5 +263,3 @@ print(timeit.timeit(stmt="(0, 1, 2, 3, 4, 5)", number=1000000))
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/119)
-
-

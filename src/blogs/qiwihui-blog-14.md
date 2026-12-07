@@ -1,6 +1,13 @@
-# 为什么python中索引从0开始
-
-
+---
+title: "为什么python中索引从0开始"
+date: 2018-09-10
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "翻译"
+issue: 14
+description: "在Python中字符串索引从0开始而不是从1开始是合乎逻辑的选择，因为python是用C语言写的，做为C的主要数据结构，数组是从0开始索引的。这在C中 是很基础的，以至于如果改变索引从1开始将会需要大量的工作。 1) 那么下一个问题：为什么在C中索引从0开始？"
+---
 在Python中字符串索引从0开始而不是从1开始是合乎逻辑的选择，因为python是用C语言写的，做为C的主要数据结构，数组是从0开始索引的。这在C中
 是很基础的，以至于如果改变索引从1开始将会需要大量的工作。
 <!--more-->
@@ -85,5 +92,3 @@ Javascript和其它许多语言，[看这](http://en.wikipedia.org/wiki/List_of_
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/14)
-
-

@@ -1,6 +1,14 @@
-# 如何在 Titanic Kaggle Challenge 中获得0.8134分
-
-
+---
+title: "如何在 Titanic Kaggle Challenge 中获得0.8134分"
+date: 2019-02-12
+updated: 2019-04-30
+category: "技术"
+tags:
+  - "翻译"
+  - "机器学习"
+issue: 55
+description: "原文：How to score 0.8134 in Titanic Kaggle Challenge 由 Kaggle 主持的泰坦尼克号生存挑战赛是一项竞赛，其目标是基于一组描述乘客的变量，例如他的年龄，性别或乘客在船上的等级，来预测特定乘客是生存或死亡。"
+---
 原文：[How to score 0.8134 in Titanic Kaggle Challenge](https://ahmedbesbes.com/how-to-score-08134-in-titanic-kaggle-challenge.html)
 
 由 Kaggle 主持的[泰坦尼克号生存挑战赛](https://www.kaggle.com/c/titanic/)是一项竞赛，其目标是基于一组描述乘客的变量，例如他的年龄，性别或乘客在船上的等级，来预测特定乘客是生存或死亡。
@@ -2499,5 +2507,3 @@ predictions_df.to_csv('./predictions/blending_base_models.csv', index=False)
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/55)
-
-

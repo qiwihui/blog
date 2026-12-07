@@ -1,6 +1,13 @@
-# 使用 Python 集成 GitHub App 和 GitHub Check API，构建持续集成服务
-
-
+---
+title: "使用 Python 集成 GitHub App 和 GitHub Check API，构建持续集成服务"
+date: 2020-12-15
+updated: 2021-02-19
+category: "技术"
+tags:
+  - "Python"
+issue: 111
+description: "这篇博客的起因是在做项目的过程中要求使用 Python 完成相应功能，现在将这部份代码按教程的流程发布出来。 原文《使用 Checks API 创建 CI 测试》中使用 Ruby，现使用 Python 完成文档示例。由于教程已经将大部分内容详细描述了，本文只列出与原来教程有不同的步骤，以及对应的 Pyt..."
+---
 这篇博客的起因是在做项目的过程中要求使用 Python 完成相应功能，现在将这部份代码按教程的流程发布出来。
 
 原文[《使用 Checks API 创建 CI 测试》](https://docs.github.com/en/free-pro-team@latest/developers/apps/creating-ci-tests-with-the-checks-api)中使用 Ruby，现使用 Python 完成文档示例。由于教程已经将大部分内容详细描述了，本文只列出与原来教程有不同的步骤，以及对应的 Python 代码。
@@ -341,5 +348,3 @@ def take_requested_action():
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/111)
-
-

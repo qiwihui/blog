@@ -1,6 +1,15 @@
-# GitHub Actions 第10天：路径触发器
-
-
+---
+title: "GitHub Actions 第10天：路径触发器"
+date: 2020-03-26
+updated: 2020-03-26
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 93
+description: "前面我们看到可以限制基于分支过滤器的工作流运行。对于由 push 或 pull request 触发的工作流，你可以对其进行限制，以使其仅在推送到特定分支或针对特定分支打开 pull request 时才触发。 你还可以限制这些工作流，以便仅在推送特定路径时才触发它们。"
+---
 前面我们看到可以限制[基于分支过滤器的](https://qiwihui.com/qiwihui-blog-84/)工作流运行。对于由 `push` 或 `pull_request` 触发的工作流，你可以对其进行限制，以使其仅在推送到特定分支或针对特定分支打开 pull request 时才触发。
 
 你还可以限制这些工作流，以便仅在[推送特定路径](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/workflow-syntax-for-github-actions#onpushpull_requestpaths)时才触发它们。
@@ -25,5 +34,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/93)
-
-

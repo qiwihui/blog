@@ -1,6 +1,13 @@
-# One problem at Haidian Book City
-
-
+---
+title: "One problem at Haidian Book City"
+date: 2018-09-10
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 2
+description: "Today, I just came by Haidian Book City as usual at Haidian dist in Beijing. and I found the problem hung on the wall nearby. It is very interesting and..."
+---
 Today, I just came by Haidian Book City as usual at Haidian dist in
     Beijing. and I found the problem hung on the wall nearby. It is very
     interesting and I want to share it.
@@ -669,5 +676,3 @@ That is perfect from the begining to the end. Many thanks to the problem
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/2)
-
-

@@ -1,6 +1,13 @@
-# CS251 - final 2021 - 问题 4
-
-
+---
+title: "CS251 - final 2021 - 问题 4"
+date: 2022-03-15
+updated: 2022-03-21
+category: "技术"
+tags:
+  - "区块链"
+issue: 157
+description: "问题4. [16 分]: Hashmasks 重入缺陷 在第8课和第3节中，我们讨论了 solidity 重入缺陷。在这个问题中，我们将看一个有趣的现实世界的例子。考虑下面16384个NFT中使用的 solidity 代码片段。通过调用此NFT合约上的 mintNFT() 函数，用户一次最多可以铸造20..."
+---
 **问题4. [16 分]: Hashmasks 重入缺陷**
 
 在第8课和第3节中，我们讨论了 solidity 重入缺陷。在这个问题中，我们将看一个有趣的现实世界的例子。考虑下面16384个NFT中使用的 solidity 代码片段。通过调用此NFT合约上的 `mintNFT()` 函数，用户一次最多可以铸造20个NFT。您可以假设所有内部变量都由构造函数正确初始化（未显示）。
@@ -121,5 +128,3 @@ contract Attacker is IERC721Receiver {
 感谢 discord **yyczz#5837** 对于这个问题的指导。
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/157)
-
-

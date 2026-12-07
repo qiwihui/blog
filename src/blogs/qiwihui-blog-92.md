@@ -1,6 +1,15 @@
-# GitHub Actions 第9天：部署到GitHub Packages
-
-
+---
+title: "GitHub Actions 第9天：部署到GitHub Packages"
+date: 2020-03-25
+updated: 2020-03-26
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 92
+description: "本月到目前为止，我们已经研究了许多执行构建并运行一些测试的方案。这些都是很棒的工作流程──它们确保进入你的项目的pull request是高质量的，并且你的主分支是健康的。 但是，你通常想采取下一步并部署自己构建的内容。例如，你可能想构建一个容器，并在每次新的主分支合入新功能时将其上传到GitHub P..."
+---
 本月到目前为止，我们已经研究了许多执行构建并运行一些测试的方案。这些都是很棒的工作流程──它们确保进入你的项目的pull request是高质量的，并且你的主分支是健康的。
 
 但是，你通常想采取下一步并部署自己构建的内容。例如，你可能想构建一个容器，并在每次新的主分支合入新功能时将其上传到[GitHub Packages](https://github.com/features/packages)。这将确保你有一个可以运行并验证每个更改的容器。
@@ -29,5 +38,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/92)
-
-

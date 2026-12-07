@@ -1,6 +1,15 @@
-# 写一个 pump.fun 智能合约，创建以太坊上的Meme发售平台
-
-
+---
+title: "写一个 pump.fun 智能合约，创建以太坊上的Meme发售平台"
+date: 2024-08-18
+updated: 2024-08-18
+category: "技术"
+tags:
+  - "区块链"
+  - "Solidity"
+  - "DeFi"
+issue: 177
+description: "Pump.fun 是 Solana 的超级 meme 发射平台。当成功在 pump.fun 上部署一枚 Meme 后，一旦代币市值达到 69,000 美元，会自动将 pump.fun 的流动性添加到 Raydium 交易所。 对于用户来说，可以降低发币费用以及繁琐的流程，主要解决的痛点是rug和老鼠仓问..."
+---
 Pump.fun 是 Solana 的超级 meme 发射平台。当成功在 pump.fun 上部署一枚 Meme 后，一旦代币市值达到 69,000 美元，会自动将 pump.fun 的流动性添加到 Raydium 交易所。
 
 对于用户来说，可以降低发币费用以及繁琐的流程，主要解决的痛点是rug和老鼠仓问题，也就是公平发射问题。pump.fun 将 Meme 团队要做的事情产品化，从代币名称、logo 到流动性和流动性销毁做到了一条龙服务。
@@ -40,5 +49,3 @@ Pump.fun 是 Solana 的超级 meme 发射平台。当成功在 pump.fun 上部�
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/177)
-
-

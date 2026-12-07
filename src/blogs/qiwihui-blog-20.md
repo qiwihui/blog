@@ -1,6 +1,13 @@
-# 在VirtualBox安装Arch Liux初步指南
-
-
+---
+title: "在VirtualBox安装Arch Liux初步指南"
+date: 2018-09-10
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 20
+description: "简单地写一下在VirtualBox上安装Arch Linux的过程，以此为在PC上安装做准备。在PC上安装的过程和下面描述的基本一致。 1. 下载iso文件：在Arch官网上下载最新的镜像，这里 我选用了163.com节点的资源，下载archlinux-2015.01.01-dual.iso；"
+---
 简单地写一下在VirtualBox上安装Arch Linux的过程，以此为在PC上安装做准备。在PC上安装的过程和下面描述的基本一致。
 <!--more-->
 
@@ -351,5 +358,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/20)
-
-

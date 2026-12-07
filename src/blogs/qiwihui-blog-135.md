@@ -1,6 +1,13 @@
-# 17. 多进程 — Python 进阶
-
-
+---
+title: "17. 多进程 — Python 进阶"
+date: 2021-03-30
+updated: 2021-03-30
+category: "技术"
+tags:
+  - "Python"
+issue: 135
+description: "在本文中，我们讨论了如何在Python中使用 multiprocessing 模块。 - 如何创建和启动多个进程 - 如何等待进程完成 - 如何在进程之间共享数据 - 如何使用 lock 来防止竞态情 - 如何使用 Queue 进行进程安全的数据/任务处理 - 如何使用 Pool 来管理多个工作进程。"
+---
 在本文中，我们讨论了如何在Python中使用 `multiprocessing` 模块。
 
 - 如何创建和启动多个进程
@@ -353,5 +360,3 @@ if __name__ == "__main__":
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/135)
-
-

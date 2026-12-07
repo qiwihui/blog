@@ -1,6 +1,13 @@
-# 01. List — Python 进阶
-
-
+---
+title: "01. List — Python 进阶"
+date: 2021-03-19
+updated: 2021-03-22
+category: "技术"
+tags:
+  - "Python"
+issue: 118
+description: "列表（List）是一种有序且可变的容器数据类型。 与集合（Set）不同，列表允许重复的元素。 它方便保存数据序列并对其进行进一步迭代。 列表用方括号创建。 my list = [\"banana\", \"cherry\", \"apple\"] - 列表（List）是一个有序且可变的数据类型。 允许重复的成员..."
+---
 列表（List）是一种有序且可变的容器数据类型。 与集合（Set）不同，列表允许重复的元素。 它方便保存数据序列并对其进行进一步迭代。 列表用方括号创建。
 
 <!--more-->
@@ -271,5 +278,3 @@ print(a[0])
 ```
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/118)
-
-

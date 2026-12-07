@@ -1,6 +1,13 @@
-# 16. 多线程 — Python 进阶
-
-
+---
+title: "16. 多线程 — Python 进阶"
+date: 2021-03-29
+updated: 2021-03-29
+category: "技术"
+tags:
+  - "Python"
+issue: 134
+description: "在本文中，我们讨论了如何在Python中使用 threading 模块。 - 如何创建和启动多个线程 - 如何等待线程完成 - 如何在线程之间共享数据 - 如何使用锁（ lock ）来防止竞态情况 - 什么是守护线程 - 如何使用 Queue 进行线程安全的数据/任务处理。"
+---
 在本文中，我们讨论了如何在Python中使用 `threading` 模块。
 
 - 如何创建和启动多个线程
@@ -304,5 +311,3 @@ if __name__ == '__main__':
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/134)
-
-

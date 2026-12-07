@@ -1,6 +1,15 @@
-# 项目：文章转博客 Podcastx
-
-
+---
+title: "项目：文章转博客 Podcastx"
+date: 2021-02-19
+updated: 2021-02-19
+category: "技术"
+tags:
+  - "Python"
+  - "机器学习"
+  - "深度学习"
+issue: 115
+description: "这个项目是对之前使用谷歌文章转语音（TTS）功能后的一个实验性产品，项目目前的功能是将博客文章转成语音进行收听。 项目地址： https://podcastx.qiwihui.com 1. 输入文章链接，生成对应文章的语音朗读，目前中文。 2. 提供内嵌播放器放入博客中，使博客可以朗读。 3. 支持对已..."
+---
 这个项目是对之前使用谷歌文章转语音（TTS）功能后的一个实验性产品，项目目前的功能是将博客文章转成语音进行收听。
 
 项目地址： https://podcastx.qiwihui.com
@@ -36,5 +45,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/115)
-
-

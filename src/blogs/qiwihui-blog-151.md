@@ -1,6 +1,13 @@
-# 使用 Merkle 树做 NFT 白名单验证
-
-
+---
+title: "使用 Merkle 树做 NFT 白名单验证"
+date: 2022-01-25
+updated: 2022-01-27
+category: "技术"
+tags:
+  - "区块链"
+issue: 151
+description: "Merkle 树现在普遍用来做线上数据验证。这篇文章主要解释和实现使用 Merkle 树做 NFT 白名单验证。 使用 Merkle 树做 NFT 白名单验证，简单来说就是将所有的白名单钱包地址做为 Merkle 树的叶节点生成一棵 Merkle 树，在部署的NFT 合约中只存储 Merkle 树的 r..."
+---
 Merkle 树现在普遍用来做线上数据验证。这篇文章主要解释和实现使用 Merkle 树做 NFT 白名单验证。
 
 使用 Merkle 树做 NFT 白名单验证，简单来说就是将所有的白名单钱包地址做为 Merkle 树的叶节点生成一棵 Merkle 树，在部署的NFT 合约中只存储 Merkle 树的 root hash，这样避免了在合约中存储所有白名单地址带来的高额 gas 费用。在 mint 时，前端生成钱包地址的 Merkle proof，调用合约进行验证即可。
@@ -206,5 +213,3 @@ console.log('Bad proof of 0xc12ae5Ba30Da6eB11978939379D383beb5Df9b33: ', badProo
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/151)
-
-

@@ -1,6 +1,13 @@
-# Cocoapods 和 Carthage 使用笔记
-
-
+---
+title: "Cocoapods 和 Carthage 使用笔记"
+date: 2018-12-26
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "iOS"
+issue: 44
+description: "CoaoaPods 是一套整体解决方案，我们在 Podfile 中指定好我们需要的第三方库。然后 CocoaPods 就会进行下载，集成，然后修改或者创建我们项目的 workspace 文件，这一系列整体操作。 相比之下，Carthage 就要轻量很多，它也会一个叫做 Cartfile 描述文件，但 C..."
+---
 ## Carthage 和 CoaoaPods 的区别
 
 `CoaoaPods` 是一套整体解决方案，我们在 `Podfile` 中指定好我们需要的第三方库。然后 `CocoaPods` 就会进行下载，集成，然后修改或者创建我们项目的 `workspace` 文件，这一系列整体操作。
@@ -232,5 +239,3 @@ brew install carthage
 - [Carthage 包管理工具，另一种敏捷轻快的 iOS & MAC 开发体验](http://swiftcafe.io/2015/10/25/swift-daily-carthage-package)
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/44)
-
-

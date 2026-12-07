@@ -1,6 +1,13 @@
-# Sui 类狼羊游戏项目开发实践
-
-
+---
+title: "Sui 类狼羊游戏项目开发实践"
+date: 2023-01-29
+updated: 2023-01-29
+category: "技术"
+tags:
+  - "区块链"
+issue: 171
+description: "这篇文章将向你介绍 Sui Move 版本的类狼羊游戏的合约和前端编写过程。阅读前，建议先熟悉以下内容： 1. Sui 命令行的基本操作； 2. Move 语法（基础和高级）和 Sui Move 的对象语法； 3. React 基本语法。 - 合约：https://github.com/AptosWol..."
+---
 这篇文章将向你介绍 Sui Move 版本的类狼羊游戏的合约和前端编写过程。阅读前，建议先熟悉以下内容：
 
 1. Sui 命令行的基本操作；
@@ -1191,5 +1198,3 @@ async function claim_egg()
 - [https://zhuanlan.zhihu.com/p/439236444](https://zhuanlan.zhihu.com/p/439236444)
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/171)
-
-

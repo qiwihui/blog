@@ -1,6 +1,13 @@
-# Making kernels for jupyter
-
-
+---
+title: "Making kernels for jupyter"
+date: 2018-10-25
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 40
+description: "一个内核是运行和解析用户代码的程序。IPython包含了一个运行和解析Python代码的内核，而且人们已经写了多种语言的内核。 当Jupyter开始一个内核的时候，它会传递它一个连接文件。它指定了如何与前端开始通信。 在Unix系统中，可用的内核列在如下文件夹中（Kernel specs）:"
+---
 一个内核是运行和解析用户代码的程序。IPython包含了一个运行和解析Python代码的内核，而且人们已经写了多种语言的内核。
 
 当Jupyter开始一个内核的时候，它会传递它一个连接文件。它指定了如何与前端开始通信。
@@ -263,5 +270,3 @@ $ jupyter kernelspec uninstall echo
  - [翻译 - Making kernels for Jupyter](https://skyrover.me/2017/12/07/making_kernels_for_jupyter/)
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/40)
-
-

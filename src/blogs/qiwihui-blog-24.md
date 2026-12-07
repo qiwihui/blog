@@ -1,6 +1,14 @@
-# 玩微信跳一跳小游戏的姿势
-
-
+---
+title: "玩微信跳一跳小游戏的姿势"
+date: 2018-09-10
+updated: 2018-09-10
+category: "技术"
+tags:
+  - "Python"
+  - "Tips"
+issue: 24
+description: "微信跳一跳小程序火了，来看一看玩耍的正确姿势。 1. 手动判断点击/像素点判断，自动点击 - 教你用Python来玩微信跳一跳，项目地址：wangshub/wechat jump game 2. OpenCV 图像分析 - 用Python+Opencv让电脑帮你玩微信跳一跳，项目地址：moneyDboa..."
+---
 微信跳一跳小程序火了，来看一看玩耍的正确姿势。
 <!--more-->
 
@@ -46,5 +54,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/24)
-
-

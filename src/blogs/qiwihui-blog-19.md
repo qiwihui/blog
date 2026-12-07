@@ -1,6 +1,13 @@
-# 9个值得知道的cURL的用法
-
-
+---
+title: "9个值得知道的cURL的用法"
+date: 2018-09-10
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "翻译"
+issue: 19
+description: "对于 HTTP 工程师和 API 设计师来说，使用命令行操作 HTTP 是非常有用的技能。cURL 库和 curl 命令可以给你设计请求，放入管道并查看相应的能力。curl 能力的缺点在于它能覆盖多广的 命令选项。使用 curl --help 会展示出150条不同的选项。这篇文章演示了9个基本的，现实程..."
+---
 对于 HTTP 工程师和 API 设计师来说，使用命令行操作 HTTP 是非常有用的技能。[cURL](http://curl.haxx.se/)
 库和 `curl` 命令可以给你设计请求，放入管道并查看相应的能力。`curl` 能力的缺点在于它能覆盖多广的
 命令选项。使用 `curl --help` 会展示出150条不同的选项。这篇文章演示了9个基本的，现实程序用到的 `curl` 命令。
@@ -322,5 +329,3 @@ X-Powered-By: http://httpkit.com
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/19)
-
-

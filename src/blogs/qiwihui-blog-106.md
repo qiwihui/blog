@@ -1,6 +1,13 @@
-# 用 Rust Actix-web 写一个 Todo 应用（二）── 请求获取和日志记录
-
-
+---
+title: "用 Rust Actix-web 写一个 Todo 应用（二）── 请求获取和日志记录"
+date: 2020-10-23
+updated: 2020-10-26
+category: "技术"
+tags:
+  - "Rust"
+issue: 106
+description: "添加根据 id 获取数据操作： pub async fn get todo(client: &Client, list id: i32) - Result { let statement = client .prepare(\"select from todo list where id = $1\")..."
+---
 ## 如何获取路径参数
 
 添加根据 id 获取数据操作：
@@ -301,5 +308,3 @@ pub async fn check_todo(
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/106)
-
-

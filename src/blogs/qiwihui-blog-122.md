@@ -1,6 +1,13 @@
-# 05. 字符串 — Python 进阶
-
-
+---
+title: "05. 字符串 — Python 进阶"
+date: 2021-03-24
+updated: 2021-03-29
+category: "技术"
+tags:
+  - "Python"
+issue: 122
+description: "字符串是字符序列。 Python中的字符串用双引号或单引号引起来。 Python字符串是不可变的，这意味着它们在创建后就无法更改。 新样式使用 format() 方法，旧样式使用 % 操作符。 a = \"The integer value is {}\".format(2) print(a)"
+---
 字符串是字符序列。 Python中的字符串用双引号或单引号引起来。
 
 ```python
@@ -303,5 +310,3 @@ print(b)
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/122)
-
-

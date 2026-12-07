@@ -1,6 +1,15 @@
-# GitHub Actions 第5天：在容器中构建
-
-
+---
+title: "GitHub Actions 第5天：在容器中构建"
+date: 2020-03-21
+updated: 2020-03-21
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 88
+description: "昨天我讨论了如何 在GitHub Actions虚拟环境上安装工具和依赖项。 但是，如果你需要更多控制权怎么办？ 或者，如果你根本不想在 Ubuntu 上运行，该怎么办？ 这是容器发光的地方。 通过创建一个包含所有需要的开发工具以及项目依赖项的容器，你不必操心在工作流运行开始时就对那些设置和安装步骤进行管理。"
+---
 昨天我讨论了如何 [在GitHub Actions虚拟环境上安装工具和依赖项](https://qiwihui.com/qiwihui-blog-87/)。 但是，如果你需要更多控制权怎么办？ 或者，如果你根本不想在 Ubuntu 上运行，该怎么办？ 这是容器发光的地方。
 
 通过创建一个包含所有需要的开发工具以及项目依赖项的容器，你不必操心在工作流运行开始时就对那些设置和安装步骤进行管理。
@@ -36,5 +45,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/88)
-
-

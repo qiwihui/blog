@@ -1,6 +1,15 @@
-# Uniswap v3 无常损失分析
-
-
+---
+title: "Uniswap v3 无常损失分析"
+date: 2022-09-17
+updated: 2022-09-17
+category: "技术"
+tags:
+  - "区块链"
+  - "投研"
+  - "DeFi"
+issue: 165
+description: "1. 对 Uniswap v3 无常损失的定量分析； 2. 如何使用策略让 Uniswap v3 LP 获得更大的收益。 基于恒定乘积的自动化做市商（AMM），去中心化交易所。 - 2018年11月 - 解决了什么问题：传统交易所 order book 买卖双方不活跃导致的长时间挂单，交易效率低下 -..."
+---
 # Uniswap v3 无常损失分析
 
 ## 目标
@@ -419,5 +428,3 @@ v3 表现更好的是 100 基点费率或 1 基点费率的稳定币对。
 - [https://kydo.substack.com/p/palm-protocol-owned-active-liquidity](https://kydo.substack.com/p/palm-protocol-owned-active-liquidity)
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/165)
-
-

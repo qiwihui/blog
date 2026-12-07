@@ -1,6 +1,13 @@
-# 11. JSON — Python 进阶
-
-
+---
+title: "11. JSON — Python 进阶"
+date: 2021-04-14
+updated: 2021-04-14
+category: "技术"
+tags:
+  - "Python"
+issue: 138
+description: "JSON（JavaScript对象表示法）是一种轻量级数据格式，用于数据交换。 在Python中具有用于编码和解码JSON数据的内置 json 模块。 只需导入它，就可以使用JSON数据了： - JSON作为“字节序列”存在，在我们需要通过网络传输（流）数据的情况下非常有用。 - 与XML相比，JSON..."
+---
 JSON（JavaScript对象表示法）是一种轻量级数据格式，用于数据交换。 在Python中具有用于编码和解码JSON数据的内置 `json` 模块。 只需导入它，就可以使用JSON数据了：
 
 ```python
@@ -314,5 +321,3 @@ print(type(player_decoded))
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/138)
-
-

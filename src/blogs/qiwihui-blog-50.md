@@ -1,6 +1,13 @@
-# Hexo git deployer 删除了提交历史记录该怎么整？
-
-
+---
+title: "Hexo git deployer 删除了提交历史记录该怎么整？"
+date: 2019-01-25
+updated: 2019-04-10
+category: "技术"
+tags:
+  - "翻译"
+issue: 50
+description: "原文：Hexo git deployer removes commits history? Let's do something about that! 我发现 Hexo 是构建博客和应用许多知名的软件开发原则的好工具，其中之一是自动化。这就是我决定将此博客与 Travis CI 集成以执行 GitHu..."
+---
 原文：[Hexo git deployer removes commits history? Let's do something about that!](https://e.printstacktrace.blog/hexo-git-deployer-removes-commits-history-lets-do-something-about-that/)
 
 我发现 [Hexo](https://hexo.io/) 是构建博客和应用许多知名的软件开发原则的好工具，其中之一是自动化。这就是我决定将此博客与 [Travis CI](https://travis-ci.org/wololock/wololock.github.io) 集成以执行 GitHub pages 部署的原因。但几天之后我注意到一个重要问题 - 从 CI 服务器部署新版本的博客导致从 `master` 分支中删除所有提交并从一次又一次地初始化提交开始。我花了一段时间才找到解决这个问题的工作方案。这篇博文解释了这个问题的简单解决方案。
@@ -93,5 +100,3 @@ deploy:
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/50)
-
-

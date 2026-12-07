@@ -1,6 +1,13 @@
-# 极路由+shadowsocks翻墙
-
-
+---
+title: "极路由+shadowsocks翻墙"
+date: 2018-09-10
+updated: 2019-10-28
+category: "技术"
+tags:
+  - "技术"
+issue: 21
+description: "翻墙折腾无止境. 使用路由器翻墙的一个好处在于，对于一些翻墙配置很繁琐的设备，只需要简单地连上路由wifi就可以实现翻墙， 来家里的朋友也可以不需要配置就可以一连翻墙. 在旧版本的极路由已经有很不错的翻墙设置方式，感谢前人的大树：三流火的shadwosocks插件.在旧版本的极路由上 设置shadows..."
+---
 翻墙折腾无止境.
 使用路由器翻墙的一个好处在于，对于一些翻墙配置很繁琐的设备，只需要简单地连上路由wifi就可以实现翻墙，
 来家里的朋友也可以不需要配置就可以一连翻墙.
@@ -85,5 +92,3 @@ cd /tmp && curl -k -o shadow.sh https://raw.githubusercontent.com/qiwihui/hiwifi
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/21)
-
-

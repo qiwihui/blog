@@ -1,6 +1,13 @@
-# 用 Rust Actix-web 写一个 Todo 应用（三）── migrations 和错误处理
-
-
+---
+title: "用 Rust Actix-web 写一个 Todo 应用（三）── migrations 和错误处理"
+date: 2020-10-24
+updated: 2020-10-26
+category: "技术"
+tags:
+  - "Rust"
+issue: 107
+description: "diesel 是一个用 rust 写的 ORM 库，支持多种数据库，同时 diesel 提供了对数据库结构的管理功能。我们将使用 diesel 对我们的数据库结构变化进行管理。 首先，安装命令行工具 diesel cli，并初始化数据库设置"
+---
 ## 使用 diesel 管理数据库变化
 
 diesel 是一个用 rust 写的 ORM 库，支持多种数据库，同时 diesel 提供了对数据库结构的管理功能。我们将使用 diesel 对我们的数据库结构变化进行管理。
@@ -204,5 +211,3 @@ impl From<PoolError> for Error {
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/107)
-
-

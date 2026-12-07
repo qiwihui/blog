@@ -1,6 +1,13 @@
-# 在 OS X 上使用 sed 命令的一些注意
-
-
+---
+title: "在 OS X 上使用 sed 命令的一些注意"
+date: 2019-01-24
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 48
+description: "在 OS X 上使用 sed 会和 GNU 上不太一致，在此记录。 1. OS X sed 不可忽略备份扩展 在 OS X 上进行文本替换时，必须要指定备份扩展，即使扩展可以为空。比如： 上面这行代码，可以在 GNU 上运行，作用是将 foo 替换为 bar，并且直接修改目标文件（-i）。但是如果在 O..."
+---
 在 OS X 上使用 `sed` 会和 GNU 上不太一致，在此记录。
 
 1. OS X `sed` 不可忽略备份扩展
@@ -61,5 +68,3 @@ perl -i -pe's/foo/bar/g' target
 - [sed command with -i option failing on Mac, but works on Linux](https://stackoverflow.com/a/4247319/3218128)
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/48)
-
-

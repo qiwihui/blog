@@ -1,6 +1,15 @@
-# GitHub Actions 第3天：跨平台构建
-
-
+---
+title: "GitHub Actions 第3天：跨平台构建"
+date: 2020-03-20
+updated: 2020-03-20
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 86
+description: "GitHub Actions 的优点之一是它不仅支持在 Linux 主机上或在容器中运行构建。GitHub 当然提供了Linux虚拟机，但是它们也提供了运行 Windows 和 macOS 的虚拟机。 macOS 虚拟环境尤其重要，因为即使作为开发人员，也不能在虚拟机上运行 macOS，除非你在 App..."
+---
 GitHub Actions 的优点之一是它不仅支持在 Linux 主机上或在容器中运行构建。GitHub 当然提供了Linux虚拟机，但是它们也提供了[运行 Windows 和 macOS](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/virtual-environments-for-github-hosted-runners) 的虚拟机。
 
 macOS 虚拟环境尤其重要，因为即使作为开发人员，也不能在虚拟机上运行 macOS，除非你在 Apple 硬件上运行它。因此，如果你要构建跨平台应用程序，则可能会限制你在本地构建和测试自己的应用程序的方式。
@@ -30,5 +39,3 @@ macOS 虚拟环境尤其重要，因为即使作为开发人员，也不能在�
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/86)
-
-

@@ -1,6 +1,13 @@
-# CSS 基础──样式篇
-
-
+---
+title: "CSS 基础──样式篇"
+date: 2021-08-16
+updated: 2021-08-16
+category: "技术"
+tags:
+  - "读书笔记"
+issue: 147
+description: "《前端小课──用好HTML》的读书笔记。 1. 外部引入：通过 link 的方式引用 CSS 样式 2. 内部引入，在 HTML 中的 head 位置添加 style 标签 - 块级标签独占一行； - inline 标签会「累加」，如同打字一样，一个字一个字往后拼接，单行显示不全会折行显示； - whi..."
+---
 《[前端小课──用好HTML](https://lefex.github.io/books/html-book/introduction.html)》的读书笔记。
 
 ### 使用css三种方式
@@ -488,5 +495,3 @@ less，sass
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/147)
-
-

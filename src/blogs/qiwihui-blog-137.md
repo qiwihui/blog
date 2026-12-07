@@ -1,6 +1,13 @@
-# 10. 日志记录 — Python 进阶
-
-
+---
+title: "10. 日志记录 — Python 进阶"
+date: 2021-04-14
+updated: 2021-04-14
+category: "技术"
+tags:
+  - "Python"
+issue: 137
+description: "Python中的日志记录模块是功能强大的内置模块，因此你可以快速将日志记录添加到应用程序中。 有5种不同的日志级别指示事件的严重程度。 默认情况下，系统仅记录 警告(WARNING) 级别及更高级别的事件。 使用 basicConfig( kwargs)，你可以自定义根记录器。 最常见的参数是 leve..."
+---
 Python中的日志记录模块是功能强大的内置模块，因此你可以快速将日志记录添加到应用程序中。
 
 ```python
@@ -287,5 +294,3 @@ logger.addHandler(logHandler)
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/137)
-
-

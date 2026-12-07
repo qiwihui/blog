@@ -1,6 +1,15 @@
-# GitHub Actions 第12天：有关工作流程的信息
-
-
+---
+title: "GitHub Actions 第12天：有关工作流程的信息"
+date: 2020-03-27
+updated: 2020-03-27
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 95
+description: "昨天我们看到GitHub为GitHub Actions工作流运行提供了一些信息，即 GITHUB TOKEN。但这还不是全部。GitHub Actions还为你提供什么其他信息？ GitHub Actions 设置了许多信息“上下文”，其中包含有关你的工作流程运行的数据。例如，github 上下文包含信..."
+---
 昨天我们看到GitHub为GitHub Actions工作流运行提供了一些信息，即 `GITHUB_TOKEN`。但这还不是全部。GitHub Actions还为你提供什么其他信息？
 
 其实很多！
@@ -41,5 +50,3 @@ GitHub Actions提供了大量有关存储库，触发运行的操作以及环境
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/95)
-
-

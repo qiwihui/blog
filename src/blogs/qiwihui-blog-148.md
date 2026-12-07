@@ -1,6 +1,15 @@
-# CPython Internals 笔记 ── 介绍、开发环境设置
-
-
+---
+title: "CPython Internals 笔记 ── 介绍、开发环境设置"
+date: 2021-08-24
+updated: 2021-08-25
+category: "技术"
+tags:
+  - "Python"
+  - "读书笔记"
+  - "CPython"
+issue: 148
+description: "这本书将涵盖 CPython 内部实现的主要概念，并学习如何： - 阅读和浏览源代码 - 从源代码编译 CPython - 更改 Python 语法并将其编译到你的 CPython 版本中 - 导航并理解诸如列表、字典和生成器的概念的内部工作原理 - 掌握 CPython 的内存管理能力 - 使用并行和..."
+---
 # 介绍
 
 这本书将涵盖 CPython 内部实现的主要概念，并学习如何：
@@ -91,5 +100,3 @@ VS Code 在工作区目录中创建一个文件夹 `.vscode`。 在此文件夹�
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/148)
-
-

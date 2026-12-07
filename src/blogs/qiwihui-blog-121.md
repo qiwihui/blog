@@ -1,6 +1,13 @@
-# 04. 集合 — Python 进阶
-
-
+---
+title: "04. 集合 — Python 进阶"
+date: 2021-03-22
+updated: 2021-03-29
+category: "技术"
+tags:
+  - "Python"
+issue: 121
+description: "集合是无序的容器数据类型，它是无索引的，可变的并且没有重复的元素。 集合用大括号创建。 使用花括号或内置的 set 函数。 my set 3 = set(\"aaabbbcccdddeeeeeffff\") print(my set 3) i = odds.intersection(primes) prin..."
+---
 集合是无序的容器数据类型，它是无索引的，可变的并且没有重复的元素。 集合用大括号创建。
 
 ```python
@@ -322,5 +329,3 @@ print(odds.difference(evens))
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/121)
-
-

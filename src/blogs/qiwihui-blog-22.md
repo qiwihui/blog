@@ -1,6 +1,13 @@
-# Nginx服务器设置HTTP/2
-
-
+---
+title: "Nginx服务器设置HTTP/2"
+date: 2018-09-10
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 22
+description: "我的博客已经支持了 HTTP/2, 在此将介绍如何在 Nginx 上设置 HTTP/2 及相关注意事项(坑)。 HTTP/2 安装需要以下前提： - Nginx 版本在1.9.5以上 - OpenSSL 版本在 1.0.2g 以上（支持 ALPN）"
+---
 我的博客已经支持了 HTTP/2, 在此将介绍如何在 Nginx 上设置 HTTP/2 及相关注意事项(坑)。
 
 ## 前提
@@ -229,5 +236,3 @@ server {
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/22)
-
-

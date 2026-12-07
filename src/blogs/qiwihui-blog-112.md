@@ -1,6 +1,14 @@
-# Google codelabs 模板
-
-
+---
+title: "Google codelabs 模板"
+date: 2020-12-28
+updated: 2021-02-19
+category: "技术"
+tags:
+  - "Tips"
+  - "GitHub Actions"
+issue: 112
+description: "项目地址：https://github.com/qiwihui/codelabs-site-template 之前用过 Google Codelabs，对于它提供的指导性，动手的编码过程非常喜欢。Codelabs 用步骤性的教学方式，一步步地引导，非常适合用来书写教程。但是这种教程的编写需要两个过程：一..."
+---
 项目地址：https://github.com/qiwihui/codelabs-site-template
 
 之前用过 Google Codelabs，对于它提供的指导性，动手的编码过程非常喜欢。Codelabs 用步骤性的教学方式，一步步地引导，非常适合用来书写教程。但是这种教程的编写需要两个过程：一是需要使用特定的格式书写，这个格式比 markdown 稍多一些内容；二是需要使用特定的工具 claat 进行转换。
@@ -20,5 +28,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/112)
-
-

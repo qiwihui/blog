@@ -1,6 +1,13 @@
-# Shadowsocks 和 V2ray 共用443端口
-
-
+---
+title: "Shadowsocks 和 V2ray 共用443端口"
+date: 2020-10-14
+updated: 2020-10-16
+category: "技术"
+tags:
+  - "GFW"
+issue: 104
+description: "之前部署了 Shadowsocks 和 V2ray 在两台服务器上，最近由于费用增加，于是决定将两个服务合并到同一台服务器上，并保持原来的配置文件不变。此文简单记录。 Shadowsocks 配置了 simple-obfs 浑下，参数为 obfs=tls。V2ray 使用 nginx + tls + w..."
+---
 ## 配置过程
 
 之前部署了 Shadowsocks 和 V2ray 在两台服务器上，最近由于费用增加，于是决定将两个服务合并到同一台服务器上，并保持原来的配置文件不变。此文简单记录。
@@ -76,5 +83,3 @@ stream {
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/104)
-
-

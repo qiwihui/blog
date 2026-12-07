@@ -1,6 +1,15 @@
-# GitHub Actions 第6天：快速失败的矩阵工作流
-
-
+---
+title: "GitHub Actions 第6天：快速失败的矩阵工作流"
+date: 2020-03-21
+updated: 2020-03-21
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 89
+description: "因此，关于 GitHub Actions 的这些帖子甚至还不到一周，我已经写了很多有关 矩阵工作流 的文章。如你还没猜到，我是忠实粉丝。 😍 但是，如果你开始设置第一个矩阵工作流程，那么你需要注意：默认情况下，矩阵工作流程会快速失败。这就是说：如果矩阵扩展中的一个作业失败，则其余作业将被取消。"
+---
 因此，关于 GitHub Actions 的这些帖子甚至还不到一周，我已经写了很多有关 [矩阵工作流](https://qiwihui.com/qiwihui-blog-85/) 的文章。如你还没猜到，我是忠实粉丝。 😍
 
 但是，如果你开始设置第一个矩阵工作流程，那么你需要注意：默认情况下，矩阵工作流程会[快速失败](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/workflow-syntax-for-github-actions#jobsjob_idstrategyfail-fast)。这就是说：如果矩阵扩展中的一个作业失败，则其余作业将被取消。
@@ -48,5 +57,3 @@ strategy:
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/89)
-
-

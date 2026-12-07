@@ -1,6 +1,13 @@
-# 12. 随机数 — Python 进阶
-
-
+---
+title: "12. 随机数 — Python 进阶"
+date: 2021-04-14
+updated: 2021-04-14
+category: "技术"
+tags:
+  - "Python"
+issue: 139
+description: "Python定义了一组用于生成或操作随机数的函数。 本文介绍： - random 模块 - 用 random.seed() 再生产数字 - 使用 secrets 模块创建密码学上强的随机数 - 用 numpy.random 创建随机 nd 数组"
+---
 Python定义了一组用于生成或操作随机数的函数。 本文介绍：
 
 - `random` 模块
@@ -210,5 +217,3 @@ print(arr)
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/139)
-
-

@@ -1,6 +1,15 @@
-# GitHub Actions 第8天：处理过时的 issue
-
-
+---
+title: "GitHub Actions 第8天：处理过时的 issue"
+date: 2020-03-23
+updated: 2020-03-26
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 91
+description: "存储库中存在过时的issue可能是一个很大的危害。如果你有数年不打算解决的issue，那么就很难找到要关注的重要问题。你永远不会合并的pull request使你看起来好像在忽略该项目。项目中的所有这些杂项都增加了无形的认知负担。 在服务行业工作的任何人都会理解此问题。这就像一个厨师的 场面调度连接 的..."
+---
 存储库中存在过时的issue可能是一个很大的危害。如果你有数年不打算解决的issue，那么就很难找到要关注的重要问题。你永远不会合并的pull request使你看起来好像在忽略该项目。项目中的所有这些杂项都增加了无形的认知负担。
 
 <!--more-->
@@ -43,5 +52,3 @@ on:
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/91)
-
-

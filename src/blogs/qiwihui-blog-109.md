@@ -1,6 +1,15 @@
-# 编码面试学习手册（Coding Interview University）
-
-
+---
+title: "编码面试学习手册（Coding Interview University）"
+date: 2020-10-31
+updated: 2020-10-31
+category: "技术"
+tags:
+  - "翻译"
+  - "Python"
+  - "机器学习"
+issue: 109
+description: "原文地址： https://github.com/jwasham/coding-interview-university 基于2020年10月30日的原文版本翻译和校对 原先我为了成为一个软件工程师而建立这份简单的学习主题清单， 但这份清单随着时间而膨胀成今天这样。在做完这份清单上的每个目标后，我成为了..."
+---
 > 原文地址： https://github.com/jwasham/coding-interview-university
 > 基于2020年10月30日的原文版本翻译和校对
 
@@ -1893,5 +1902,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/109)
-
-

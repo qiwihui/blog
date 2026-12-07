@@ -1,6 +1,13 @@
-# Rust如何解决依赖地狱
-
-
+---
+title: "Rust如何解决依赖地狱"
+date: 2019-04-30
+updated: 2019-04-30
+category: "技术"
+tags:
+  - "翻译"
+issue: 68
+description: "原文：How Rust Solved Dependency Hell 每隔一段时间我就会参与一个关于依赖管理和版本的对话，通常是在工作中，其中会出现“依赖地狱”的主题。如果你对这个术语不熟悉，那么我建议你查一下。简要总结可能是：“处理应用程序依赖版本和依赖冲突所带来的挫败感”。带着这个，让我们先获得关于..."
+---
 原文：[How Rust Solved Dependency Hell](https://stephencoakley.com/2019/04/24/how-rust-solved-dependency-hell)
 
 每隔一段时间我就会参与一个关于依赖管理和版本的对话，通常是在工作中，其中会出现“依赖地狱”的主题。如果你对这个术语不熟悉，那么我建议你查一下。简要总结可能是：“处理应用程序依赖版本和依赖冲突所带来的挫败感”。带着这个，让我们先获得关于依赖解析的一些技术。
@@ -142,5 +149,3 @@ Rust在编译和打包方面的精心设计以（主要）无痛依赖管理的�
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/68)
-
-

@@ -1,6 +1,13 @@
-# 06. collections — Python 进阶
-
-
+---
+title: "06. collections — Python 进阶"
+date: 2021-03-25
+updated: 2021-03-29
+category: "技术"
+tags:
+  - "Python"
+issue: 123
+description: "Python 中的 collections 模块实现了专门的容器数据类型，提供了 Python 通用内置容器dict，list，set和tuple的替代方案。 - namedtuple：用于创建具有命名字段的元组子类的工厂函数 - OrderedDict：用于记住条目添加顺序的dict子类 - Coun..."
+---
 Python 中的 `collections` 模块实现了专门的容器数据类型，提供了 Python 通用内置容器dict，list，set和tuple的替代方案。
 
 包含以下工具：
@@ -217,5 +224,3 @@ print(d)
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/123)
-
-

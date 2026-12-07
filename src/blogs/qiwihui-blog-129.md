@@ -1,6 +1,13 @@
-# 18. 函数参数 — Python 进阶
-
-
+---
+title: "18. 函数参数 — Python 进阶"
+date: 2021-03-29
+updated: 2021-03-29
+category: "技术"
+tags:
+  - "Python"
+issue: 129
+description: "在本文中，我们将详细讨论函数形参（parameters）和函数实参（arguments）。 我们将学习： - 形参和实参之间的区别 - 位置和关键字参数 - 默认参数 - 变长参数（ args 和 kwargs） - 容器拆包成函数参数 - 局部与全局参数 - 参数传递（按值还是按引用？）"
+---
 在本文中，我们将详细讨论函数形参（parameters）和函数实参（arguments）。 我们将学习：
 
 - 形参和实参之间的区别
@@ -326,5 +333,3 @@ print('my_list after bar():', my_list)
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/129)
-
-

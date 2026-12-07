@@ -1,6 +1,13 @@
-# 在 “Deploy to Heroku” 之后手动更新Heroku应用
-
-
+---
+title: "在 “Deploy to Heroku” 之后手动更新Heroku应用"
+date: 2019-05-05
+updated: 2019-05-06
+category: "技术"
+tags:
+  - "Tips"
+issue: 69
+description: "这个tips以RSSHub为例子。我在Heroku上部署了RSSHub用以日常RSS需求，这个已经部署很久了（2018年11月），准备更新一版，记录如下。 1. 登录Heroku，按照提示进行认证并登录。 2. 获取最新代码，这里我在RSSHub项目目录中进行了拉取（pull）："
+---
 这个tips以RSSHub为例子。我在Heroku上部署了RSSHub用以日常RSS需求，这个已经部署很久了（2018年11月），准备更新一版，记录如下。
 
 <!--more-->
@@ -122,5 +129,3 @@ HEROKU_SLUG_COMMIT: a8066bd
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/69)
-
-

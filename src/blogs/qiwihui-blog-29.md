@@ -1,6 +1,13 @@
-# 使用 Travis CI 自动更新博客
-
-
+---
+title: "使用 Travis CI 自动更新博客"
+date: 2018-09-10
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 29
+description: "Travis CI 自动检测代码变化，拉取，编译博客并部署到 GitHub Pages 写好博客之后，部署总会占去一段时间：编译、部署、推送和检查。手动部署多了也就烦了，一则容易出错， 比如把 master 分支用 gh-pages 分支覆盖了，二则劳动是重复的，重复的劳动就应该自动化去解决。"
+---
 Travis CI 自动检测代码变化，拉取，编译博客并部署到 GitHub Pages
 
 写好博客之后，部署总会占去一段时间：编译、部署、推送和检查。手动部署多了也就烦了，一则容易出错，
@@ -110,5 +117,3 @@ notifications:
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/29)
-
-

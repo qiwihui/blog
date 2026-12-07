@@ -1,6 +1,13 @@
-# Tornado Cash 基本原理
-
-
+---
+title: "Tornado Cash 基本原理"
+date: 2022-09-06
+updated: 2022-09-17
+category: "技术"
+tags:
+  - "区块链"
+issue: 164
+description: "假设地址 A 发送了 100 ETH 给地址 B，由于在区块链上所有的数据都是公开的，所以全世界都知道地址 A 和地址 B 进行了一次交易，如果地址A和地址 B 属于同一个用户 Alice，则大家知道Alice仍然拥有 100 ETH，如果地址B属于用户 Bob，则大家知道 Bob 现在有 100ETH..."
+---
 假设地址 A 发送了 100 ETH 给地址 B，由于在区块链上所有的数据都是公开的，所以全世界都知道地址 A 和地址 B 进行了一次交易，如果地址A和地址 B 属于同一个用户 Alice，则大家知道Alice仍然拥有 100 ETH，如果地址B属于用户 Bob，则大家知道 Bob 现在有 100ETH 了。一个问题就是：如何在交易的过程中保持隐蔽呢，或者说隐藏发送用户与接收用户之前的练习？那就要用到 Tornado Cash。
 
 用户将资金存入Tornado Cash，然后将资金提取到另一个地址中，在区块链上记录上，这两个地址之间的联系就大概率断开了。那 Tornado Cash 是如何做到的呢？
@@ -65,5 +72,3 @@ zk-SNARK 验证器合约由 circom 编写的验证电路通过 snarkjs 库生成
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/164)
-
-

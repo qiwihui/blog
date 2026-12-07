@@ -1,6 +1,13 @@
-# 用 Rust Actix-web 写一个 Todo 应用（四）── 测试
-
-
+---
+title: "用 Rust Actix-web 写一个 Todo 应用（四）── 测试"
+date: 2020-10-26
+updated: 2020-10-26
+category: "技术"
+tags:
+  - "Rust"
+issue: 108
+description: "在测试前，先简单重构，方便构建测试。 并将原来的 hello 视图移至 handlers.rs 中，此时 main.rs 中路由修改为如下： // ... 转移 - [get(\"/\")] -async fn hello() - impl Responder { - format!(\"Hello worl..."
+---
 对程序进行集成测试。
 
 <!--more-->
@@ -355,5 +362,3 @@ test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/108)
-
-

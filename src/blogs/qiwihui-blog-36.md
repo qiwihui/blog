@@ -1,6 +1,14 @@
-# 基于机器学习的垃圾短信过滤应用
-
-
+---
+title: "基于机器学习的垃圾短信过滤应用"
+date: 2018-09-10
+updated: 2018-09-10
+category: "技术"
+tags:
+  - "机器学习"
+  - "iOS"
+issue: 36
+description: "基于机器学习的垃圾短信过滤 1. Scikit-Learn 短信过滤模型训练， - 模型，SVM - 判断是不是垃圾短信 - 判断短信类型 - 数据，wandouqiang/RubbishMessage - 训练 - 评估 2. iOS CoreML介绍 3. 使用 coremltools 将 Scik..."
+---
 基于机器学习的垃圾短信过滤
 
 1. Scikit-Learn 短信过滤模型训练，
@@ -26,5 +34,3 @@
 7. 优化模型大小，App大小及性能
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/36)
-
-

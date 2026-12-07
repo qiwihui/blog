@@ -1,6 +1,13 @@
-# 使用 Git Hooks 实现项目自动部署
-
-
+---
+title: "使用 Git Hooks 实现项目自动部署"
+date: 2018-09-10
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 18
+description: "自动化部署解放双手，发展生产力，更重要的是可以减少部署过程中的错误操作。 之前使用git做为我博客的版本控制，使用Github Pages托管我的博客，所以部署方面都交给了github， 但是当我要部署另一个web应用时，显然要部署在自己的VPS上，把VPS做为git服务器的同时，每次push 代码到服..."
+---
 自动化部署解放双手，发展生产力，更重要的是可以减少部署过程中的错误操作。
 <!--more-->
 
@@ -169,5 +176,3 @@ git reset --hard origin/master
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/18)
-
-

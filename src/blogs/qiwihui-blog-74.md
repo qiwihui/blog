@@ -1,6 +1,13 @@
-# HMM理解思路
-
-
+---
+title: "HMM理解思路"
+date: 2019-06-03
+updated: 2019-06-04
+category: "技术"
+tags:
+  - "机器学习"
+issue: 74
+description: "本文整理简单整理一下HMM的理解思路。 性质： - 有限历史假设 - 时间不变性 1. 模型定义： 1、初始状态概率向量 $\\pi=(\\pi i)$，其中 $\\pi {i}=P(i {1}=q {i}), \\quad i=1,2, \\cdots, N$ 2、状态转移概率矩阵 $A=\\left[a {i..."
+---
 HMM
 ====
 
@@ -73,5 +80,3 @@ HMM
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/74)
-
-

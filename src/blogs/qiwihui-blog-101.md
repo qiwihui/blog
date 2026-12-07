@@ -1,6 +1,15 @@
-# GitHub Actions 第18天：文件
-
-
+---
+title: "GitHub Actions 第18天：文件"
+date: 2020-04-11
+updated: 2020-04-11
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 101
+description: "当你构建执行pull request验证或持续集成构建的工作流时，你通常希望获取该构建输出并保存它，以便以后使用。有时创建一个软件包并将其发布到GitHub packages之类的软件包仓库中是有意义的 。但是有时你只想将其存储为构建输出的一部分，以后可以下载。GitHub Actions允许你将文件上..."
+---
 当你构建执行pull request验证或持续集成构建的工作流时，你通常希望获取该构建输出并保存它，以便以后使用。有时创建一个软件包并将其发布到[GitHub packages](https://qiwihui.com/qiwihui-blog-92/)之类的软件包仓库中是有意义的 。但是有时你只想将其存储为构建输出的一部分，以后可以下载。GitHub Actions允许你将文件上传为工作流的一部分，以供日后下载。
 
 要将文件作为构建的一部分进行上传，可以使用 [`upload-artifact`](https://github.com/actions/upload-artifact) 操作。你可以指定为其创建文件的路径–你可以指定单个文件或文件夹，以及文件的名称。你指定的路径将以你指定的工件名称存档到一个zip文件中。
@@ -27,5 +36,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/101)
-
-

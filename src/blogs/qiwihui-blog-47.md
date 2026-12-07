@@ -1,6 +1,13 @@
-# GitHub Pages 自定义域名实践整理
-
-
+---
+title: "GitHub Pages 自定义域名实践整理"
+date: 2019-01-24
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 47
+description: "这篇博客将整理在配置博客以及项目 Pages 的自定义域名过程，遇到的问题以及解决方法。Github 的文档对于如何配置自定义域名有详细的介绍，这里不会全部翻译，只重点记录实践的过程，内容涉及为用户网站，公司网站，以及项目网站添加 Apex 域名（qiwihui.com），二级域名（www.qiwihu..."
+---
 这篇博客将整理在配置博客以及项目 Pages 的自定义域名过程，遇到的问题以及解决方法。[Github 的文档](https://help.github.com/articles/using-a-custom-domain-with-github-pages/)对于如何配置自定义域名有详细的介绍，这里不会全部翻译，只重点记录实践的过程，内容涉及为用户网站，公司网站，以及项目网站添加 `Apex` 域名（qiwihui.com），二级域名（www.qiwihui.com）以及开启 HTTPS。最后，所有指向 `www.qiwihui.com` 的请求将会被重定向至 `https://qiwihui.com`。
 
 <!--more-->
@@ -129,5 +136,3 @@ Github 会自动保持 HTTPS 证书的有效。
 - [Custom subdomains in GitHub project pages](https://anmonteiro.com/2015/08/custom-subdomains-in-github-project-pages/)
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/47)
-
-

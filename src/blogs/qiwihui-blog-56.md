@@ -1,6 +1,14 @@
-# 机器学习项目清单
-
-
+---
+title: "机器学习项目清单"
+date: 2019-02-18
+updated: 2019-02-18
+category: "技术"
+tags:
+  - "翻译"
+  - "机器学习"
+issue: 56
+description: "原文来自于《Hands-On Machine Learning with Scikit-Learn and TensorFlow》，这是一本系统学习机器学习和深度学习非常不错的入门书籍，理论和实践兼而有之。 此清单可以指导你完成机器学习项目。主要有八个步骤："
+---
 [原文](http://www.ic.unicamp.br/~sandra/pdf/Hands_On_Machine_Learning_with_Scikit_Learn_and_TensorFlow-427-432.pdf)来自于《[Hands-On Machine Learning with Scikit-Learn and TensorFlow](https://book.douban.com/subject/26840215/)》，这是一本系统学习机器学习和深度学习非常不错的入门书籍，理论和实践兼而有之。
 
 此清单可以指导你完成机器学习项目。主要有八个步骤：
@@ -167,5 +175,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/56)
-
-

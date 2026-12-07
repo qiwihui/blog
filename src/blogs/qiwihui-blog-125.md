@@ -1,6 +1,13 @@
-# 08. Lambda 函数 — Python 进阶
-
-
+---
+title: "08. Lambda 函数 — Python 进阶"
+date: 2021-03-25
+updated: 2021-03-29
+category: "技术"
+tags:
+  - "Python"
+issue: 125
+description: "Lambda函数是一个小的（一行）匿名函数，没有函数名称。 Lambda函数可以接受任意数量的参数，但只能具有一个表达式。 虽然使用def关键字定义了普通函数，但在Python中，使用lambda关键字定义了匿名函数。 当简单函数仅在代码中使用一次或短时间时，可以使用Lambda函数。 最常见的用途是作..."
+---
 Lambda函数是一个小的（一行）匿名函数，没有函数名称。 Lambda函数可以接受任意数量的参数，但只能具有一个表达式。 虽然使用def关键字定义了普通函数，但在Python中，使用lambda关键字定义了匿名函数。
 
 ```python
@@ -134,5 +141,3 @@ print(sum_a)
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/125)
-
-

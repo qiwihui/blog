@@ -1,6 +1,13 @@
-# 19. 星号操作符 — Python 进阶
-
-
+---
+title: "19. 星号操作符 — Python 进阶"
+date: 2021-03-29
+updated: 2024-03-20
+category: "技术"
+tags:
+  - "Python"
+issue: 130
+description: "星号（ ）可用于Python中的不同情况： - 乘法和幂运算 - 创建具有重复元素的列表，元组或字符串 - args， kwargs 和仅关键字参数 - 拆包列表/元组/字典的函数参数 - 拆包容器 - 将可迭代对象合并到列表中/合并字典 - 对可变长度参数使用 args - 对长度可变的关键字参数使用..."
+---
 星号（ `*` ）可用于Python中的不同情况：
 
 - 乘法和幂运算
@@ -217,5 +224,3 @@ print(dict_c)
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/130)
-
-

@@ -1,6 +1,14 @@
-# 《编写高质量Python代码的59个有效方法》笔记
-
-
+---
+title: "《编写高质量Python代码的59个有效方法》笔记"
+date: 2020-01-09
+updated: 2020-01-09
+category: "技术"
+tags:
+  - "Python"
+  - "Tips"
+issue: 79
+description: "- Python 3 - CPython, PyPy, Jython, IronPython Python 3中：bytes实例包含原始的8位值，str实例包含Unicode字符。把Unicode字符表示为二进制数据，最常见的编码方式是UTF-8。"
+---
 ### 1. Python版本
 
 - Python 3
@@ -290,5 +298,3 @@ CPyhton：引用计数，gc
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/79)
-
-

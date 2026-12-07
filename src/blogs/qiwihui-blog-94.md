@@ -1,6 +1,15 @@
-# GitHub Actions 第11天：密码（Secrets）
-
-
+---
+title: "GitHub Actions 第11天：密码（Secrets）"
+date: 2020-03-27
+updated: 2021-04-28
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 94
+description: "昨天我们建立了一个基于改变路径触发的工作流; 它的目标是发布文档。如果仔细看，在工作流程的底部，我们引用了一个变量。看起来有点像我们引用矩阵变量的方式 ，而这里引用了一个密码。 在部署场景中，你通常会需要令牌或密码之类的东西──GitHub Actions支持将这些作为密码保存在存储库中。"
+---
 昨天我们建立了一个基于[改变路径](https://qiwihui.com/qiwihui-blog-93/)触发的工作流; 它的目标是发布文档。如果仔细看，在工作流程的底部，我们引用了一个变量。看起来有点像我们[引用矩阵变量](https://qiwihui.com/qiwihui-blog-85/)的方式 ，而这里引用了一个密码。
 
 在部署场景中，你通常会需要令牌或密码之类的东西──GitHub Actions支持将这些作为密码保存在存储库中。
@@ -51,5 +60,3 @@ GitHub明确 **禁用** 了对来自fork的工作流提供密码的功能。这�
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/94)
-
-

@@ -1,6 +1,13 @@
-# Git 小结
-
-
+---
+title: "Git 小结"
+date: 2018-09-10
+updated: 2019-02-12
+category: "技术"
+tags:
+  - "Tips"
+issue: 13
+description: "整理自手把手教你用git. 1. git reflog 查看历史记录的版本号id 2. Discard: git reset --hard HEAD^ git reset --hard HEAD 100 git reset --hard 3. git checkout -- + 修改后，还没有放到暂存区..."
+---
 整理自[手把手教你用git](http://www.cnblogs.com/tugenhua0707/p/4050072.html).
 <!--more-->
 
@@ -44,5 +51,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/13)
-
-

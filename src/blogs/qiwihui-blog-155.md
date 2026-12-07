@@ -1,6 +1,13 @@
-# 如何创建一个代币承销商 dApp
-
-
+---
+title: "如何创建一个代币承销商 dApp"
+date: 2022-02-28
+updated: 2022-02-28
+category: "技术"
+tags:
+  - "区块链"
+issue: 155
+description: "这篇教程我们来完成 scaffold-eth 项目的第二个挑战：代币承销商，我们可以在网站 speedrunethereum.com 中查看或者直接查看对应的 Github 连接：scaffold-eth/scaffold-eth-typescript-challenges。"
+---
 这篇教程我们来完成 scaffold-eth 项目的第二个挑战：[代币承销商](https://speedrunethereum.com/challenge/token-vendor)，我们可以在网站 [speedrunethereum.com](http://speedrunethereum.com/) 中查看或者直接查看对应的 Github 连接：[scaffold-eth/scaffold-eth-typescript-challenges](https://github.com/scaffold-eth/scaffold-eth-typescript-challenges)。
 
 这个挑战的目的是创建一个自己的ERC20代币，并编写承销商合约，实现用户对代币的购买和卖出。下面，我们一步步完成这个过程。
@@ -676,5 +683,3 @@ Congratulations! 你已经完成了这个教程
 7. 以及关于 web3 开发的知识，包括 hardhat，react 等。
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/155)
-
-

@@ -1,6 +1,13 @@
-# 使用Nginx，supervisor在DigitalOcean中部署tornado项目
-
-
+---
+title: "使用Nginx，supervisor在DigitalOcean中部署tornado项目"
+date: 2018-09-10
+updated: 2019-01-31
+category: "技术"
+tags:
+  - "技术"
+issue: 17
+description: "一直在想把微信的公众号的文章导出为RSS阅读，方便阅读和减少对微信的依赖，后来看到 zhu327/rss 这个项目，这是一个用来生成微博，微信公众号，知乎日报 RSS 的Web APP。 但是这个项目的demo部署在Red Hat的openshift上， 囿于对这个cloud的操作不是很熟，所以想着把这..."
+---
 一直在想把微信的公众号的文章导出为RSS阅读，方便阅读和减少对微信的依赖，后来看到 
 [zhu327/rss](https://github.com/zhu327/rss) 这个项目，这是一个用来生成微博，微信公众号，知乎日报 RSS 的Web APP。
 但是这个项目的demo部署在Red Hat的openshift上，
@@ -293,5 +300,3 @@ Nginx很好很强大，我们用它来做为我们的HTTP服务器。
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/17)
-
-

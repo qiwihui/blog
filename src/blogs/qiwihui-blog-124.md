@@ -1,6 +1,13 @@
-# 07. Itertools — Python 进阶
-
-
+---
+title: "07. Itertools — Python 进阶"
+date: 2021-03-25
+updated: 2021-03-29
+category: "技术"
+tags:
+  - "Python"
+issue: 124
+description: "Python itertools 模块是用于处理迭代器的工具集合。 简而言之，迭代器是可以在for循环中使用的数据类型。 Python中最常见的迭代器是列表。 有关所有可能的 itertools，请参见 https://docs.python.org/3/library/itertools.html。"
+---
 Python `itertools` 模块是用于处理迭代器的工具集合。 简而言之，迭代器是可以在for循环中使用的数据类型。 Python中最常见的迭代器是列表。
 
 有关所有可能的 itertools，请参见 [https://docs.python.org/3/library/itertools.html](https://docs.python.org/3/library/itertools.html)。
@@ -183,5 +190,3 @@ for i in repeat("A", 3):
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/124)
-
-

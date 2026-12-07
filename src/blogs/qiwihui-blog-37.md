@@ -1,6 +1,14 @@
-# Spark 机器学习实践
-
-
+---
+title: "Spark 机器学习实践"
+date: 2018-09-10
+updated: 2018-09-10
+category: "技术"
+tags:
+  - "Spark"
+  - "机器学习"
+issue: 37
+description: "- kmeans 聚类 - 随机森林分类 View on GitHub"
+---
 大纲：
 
 1. spark
@@ -14,5 +22,3 @@
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/37)
-
-

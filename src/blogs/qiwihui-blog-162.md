@@ -1,6 +1,14 @@
-# Sui 公链研究整理
-
-
+---
+title: "Sui 公链研究整理"
+date: 2022-07-30
+updated: 2022-09-17
+category: "技术"
+tags:
+  - "区块链"
+  - "投研"
+issue: 162
+description: "官网：https://sui.io/ 白皮书：https://github.com/MystenLabs/sui/blob/main/doc/paper/sui.pdf 水平可扩展性，高吞吐，低延迟。 1. 变体 Move 语言 1. 安全特性（内存安全，Move Prover） 2. 编程范式：虽然大..."
+---
 官网：[https://sui.io/](https://sui.io/)
 
 白皮书：[https://github.com/MystenLabs/sui/blob/main/doc/paper/sui.pdf](https://github.com/MystenLabs/sui/blob/main/doc/paper/sui.pdf)
@@ -133,5 +141,3 @@ SUI 持有者可以将自己的 SUI 委托给给验证者进行质押，在每�
 8. [https://twitter.com/state_xyz/status/1551878856151142401](https://twitter.com/state_xyz/status/1551878856151142401)
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/162)
-
-

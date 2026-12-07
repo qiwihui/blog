@@ -1,6 +1,15 @@
-# GitHub Actions 第4天：安装工具
-
-
+---
+title: "GitHub Actions 第4天：安装工具"
+date: 2020-03-20
+updated: 2020-03-20
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 87
+description: "昨天我提到 GitHub Actions 提供了 Linux，Windows 和 macOS 虚拟环境，你可以在其中运行工作流。 但是这些环境上实际安装了什么？ 原来有很多安装。 团队试图通过许多不同的平台使我们的运行器（runners）保持最新状态。 因此，你会发现许多不同版本的Python，Ruby..."
+---
 昨天我提到 GitHub Actions 提供了 [Linux，Windows 和 macOS 虚拟环境](https://qiwihui.com/qiwihui-blog-86/)，你可以在其中运行工作流。
 
 但是这些环境上实际安装了什么？ 原来有[很多安装](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/software-installed-on-github-hosted-runners)。
@@ -52,5 +61,3 @@ run: brew install ninja
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/87)
-
-

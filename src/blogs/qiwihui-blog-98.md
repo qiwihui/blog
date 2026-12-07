@@ -1,6 +1,15 @@
-# GitHub Actions 第15天：在步骤之间共享数据
-
-
+---
+title: "GitHub Actions 第15天：在步骤之间共享数据"
+date: 2020-03-29
+updated: 2020-03-29
+category: "技术"
+tags:
+  - "翻译"
+  - "Tips"
+  - "GitHub Actions"
+issue: 98
+description: "在 GitHub Actions 的任务中，你可以有多个步骤 ，一个接一个地运行。每个步骤可能是调用一个操作（例如，检出存储库中的代码或安装特定版本的Node.js），也可能是一个 run，仅运行你提供的脚本的步骤。 但是通常你希望与之前执行的步骤进行交互，例如，你可能希望运行一个步骤来更新软件的版本号..."
+---
 在 GitHub Actions 的任务中，你可以有多个步骤 ，一个接一个地运行。每个步骤可能是调用一个操作（例如，[检出存储库中的代码](https://github.com/actions/checkout)或[安装特定版本的Node.js](https://github.com/actions/setup-node)），也可能是一个 `run`，仅运行你提供的脚本的步骤。
 
 但是通常你希望与之前执行的步骤进行交互，例如，你可能希望运行一个步骤来更新软件的版本号，以使其准备好发布。然后，你可能需要在实际的发布步骤中使用该版本号。
@@ -48,5 +57,3 @@ GitHub Actions将这些步骤作为单独的脚本运行──这意味着在单
 
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/98)
-
-

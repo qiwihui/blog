@@ -1,6 +1,14 @@
-# 网络故障透露中国互联网接入现状
-
-
+---
+title: "网络故障透露中国互联网接入现状"
+date: 2019-05-18
+updated: 2019-05-18
+category: "技术"
+tags:
+  - "翻译"
+  - "GFW"
+issue: 71
+description: "原文：Internet Outage Reveals Reach of China’s Connectivity 太平洋标准时间5月13日中午12点30分（北京时间5月14日凌晨3:30），中国电信经历了持续近5个小时的重大故障，后续效应持续了几个小时。正如在美国对贸易政策的紧张局势加剧之时所做的那样..."
+---
 原文：[Internet Outage Reveals Reach of China’s Connectivity](https://blog.thousandeyes.com/internet-outage-reveals-reach-of-chinas-connectivity/)
 
 太平洋标准时间5月13日中午12点30分（北京时间5月14日凌晨3:30），中国电信经历了持续近5个小时的重大故障，后续效应持续了几个小时。正如在美国对贸易政策的紧张局势加剧之时所做的那样，可能很容易让人联想到对潜在地缘政治动机的猜测。然而，这种猜测忽略了许多人都不知道的关于中国和互联网的一些重要的基本现实。这次中断是深入了解中国互联网连接状况的绝佳机会。
@@ -70,5 +78,3 @@
 主要的互联网中断是企业团队关注企业所依赖的大量外部依赖关系的警钟。如果你无法深入了解四面墙以外的应用和网络层条件，那么当你的云和互联网生态系统发生不可预测的事情时，您将陷入困境。
 
 [View on GitHub](https://github.com/qiwihui/blog/issues/71)
-
-
