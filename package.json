@@ -1,0 +1,19 @@
+{
+  "name": "qiwihui-blog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "dev": "bun scripts/serve.ts",
+    "verify": "bun scripts/verify.ts"
+  },
+  "dependencies": {
+    "highlight.js": "^11.12.0",
+    "katex": "^0.19.1",
+    "markdown-it": "^15.0.3"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/markdown-it": "^14.2.0"
+  }
+}
