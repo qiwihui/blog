@@ -40,10 +40,10 @@ jobs:
           commit-message: "chore: sync issues to src markdown by issue number"
           title: "chore: sync issues into src markdown files"
           body: |
-            This PR syncs GitHub issues into `src/blogs/*.md` and regenerates `src/SUMMARY.md`.
+            This PR syncs GitHub issues into frontmatter-enriched `src/blogs/*.md` files.
 
-            - Source: repository issues (excluding PRs)
+            - Source: repository issues (excluding PRs and `TODO`-labeled items)
             - File naming: `qiwihui-blog-<issue_number>.md`
-            - Ordering: sorted by issue number (desc) in `src/SUMMARY.md`
+            - Safety guard: aborts non-zero if 0 eligible issues are returned
           branch: automation/sync-issues-to-src
           delete-branch: true
