@@ -177,9 +177,9 @@ function processMathOutsideCode(mdBody: string): {
     return pushToken(`<div class="math-block">${renderKatexSafe(tex, true)}</div>`, true);
   });
 
-  // Inline math $...$ (avoid matching currency like $100 or $69,000 and escaped \$)
-  masked = masked.replace(/(?<!\\)\$(?!\s)([^$\n]+?)(?<!\\)(?<!\s)\$/g, (full, tex: string) => {
-    if (/^\d[\d,.\s]*$/.test(tex.trim())) return full;
+  // Inline math $...$ (avoid matching currency like $100, $1.24亿–$2.30亿, $69K, and escaped \$)
+  masked = masked.replace(/(?<!\\)\$(?!\s)([^$\n]+?)(?<!\\)(?<!\s)\$(?![\dA-Za-z])/g, (full, tex: string) => {
+    if (/^\d[\d,.\s]*$/.test(tex.trim()) || /[\u4e00-\u9fff]/.test(tex)) return full;
     hasMath = true;
     return pushToken(renderKatexSafe(tex, false), false);
   });

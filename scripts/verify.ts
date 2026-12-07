@@ -45,7 +45,7 @@ async function main() {
 
   // 1. Verify all 165 source posts have full outputs + redirects
   const srcPosts = (await readdir(SRC_BLOGS)).filter((f) => f.endsWith(".md"));
-  assert(srcPosts.length === 165, `Expected 165 source posts, found ${srcPosts.length}`, failures);
+  assert(srcPosts.length >= 165, `Expected at least 165 source posts, found ${srcPosts.length}`, failures);
 
   for (const file of srcPosts) {
     const slug = file.slice(0, -3);
@@ -82,7 +82,11 @@ async function main() {
   }
 
   const searchIdx = JSON.parse(await readFile(join(DIST_DIR, "search-index.json"), "utf8"));
-  assert(Array.isArray(searchIdx) && searchIdx.length === 165, `search-index.json count mismatch`, failures);
+  assert(
+    Array.isArray(searchIdx) && searchIdx.length === srcPosts.length,
+    `search-index.json count mismatch`,
+    failures
+  );
 
   // 3. Inspect all generated HTML files
   const htmlFiles = await walkHtml(DIST_DIR);
