@@ -13,6 +13,7 @@ description: "qiwihui 开源与独立开发项目合集，涵盖区块链智能�
 
 ## Python、AI 与内容工具
 
+- **[pstack 工程实战手册](https://pstack.qiwihui.com/)**：围绕 `/poteto-mode`、22 个 Playbook、36 个 Skills 与 TLA+/Lean 4 形式化验证整理的多语种工程手册（附 [English Handbook](https://pstack.qiwihui.com/en/) 与多端安装工具 [pstack-all](https://github.com/qiwihui/pstack-all)）。
 - **[每日一题 (codedays.app)](https://codedays.app/)**：通过每日一封编程题目邮件持续训练算法与工程思维。
 - **[Podcastx](https://podcastx.qiwihui.com/)**：将文章与新闻转为自然语音播客的文本转语音服务。
 - **[Yet Another Thread Reader](https://yatr.qiwihui.com)**：更清爽的 Twitter / X 长推文阅读器。
